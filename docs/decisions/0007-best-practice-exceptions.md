@@ -18,7 +18,7 @@ A few rules conflict with deliberate choices.
 
 These rules are switched off with `BestPracticeAnalyzer_IgnoreRules` annotations, each for a stated reason.
 
-**On the model:**
+On the model:
 
 | Rule | Why it is an exception |
 |---|---|
@@ -28,7 +28,7 @@ These rules are switched off with `BestPracticeAnalyzer_IgnoreRules` annotations
 | `REDUCE_NUMBER_OF_CALCULATED_COLUMNS` | The calculated columns flatten the parent-child hierarchy (`PATH` and the level columns) and flag the last sales date. All are small dimension columns. |
 | `MINIMIZE_POWER_QUERY_TRANSFORMATIONS` | The Date table is generated in Power Query by design. |
 
-**On `Sales Team[EmployeeKey]` and `[ManagerKey]`:**
+On `Sales Team[EmployeeKey]` and `[ManagerKey]`:
 
 | Rule | Why it is an exception |
 |---|---|
@@ -36,5 +36,5 @@ These rules are switched off with `BestPracticeAnalyzer_IgnoreRules` annotations
 
 ## Consequences
 
-- CI stays strict: any new violation fails the build. The exceptions are visible in the model files and explained here.
+- CI stays strict, so any new violation fails the build. The exceptions are visible in the model files and explained here.
 - An exception needs a written reason before it is added.

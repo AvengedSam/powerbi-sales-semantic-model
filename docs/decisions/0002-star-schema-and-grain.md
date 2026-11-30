@@ -8,11 +8,11 @@ Reporting needs sales by product, customer, sales person and date, compared agai
 
 ## Decision
 
-- **Sales at order-line grain.** One row per product on an order, because returns and price corrections happen per line. Amounts are stored after discount. Status (Open, Shipped, Returned, Cancelled) stays on the fact, and measures decide what counts: Net Sales is gross minus returns, and cancelled lines never count.
-- **Targets as a second fact at month × account executive grain.** It joins to Date on the first day of the month. The `Target` measure returns blank unless the date filter covers whole months, so a daily view never shows a misleading partial target.
-- **Customer as a type 2 dimension.** A surrogate `CustomerKey` per version, plus the business key `Customer ID` and validity dates. Each Sales row points at the version that was valid on the order date. Customer counts use `Customer ID`, never the surrogate key.
-- **Date as a role-playing dimension.** Order date is the active relationship and ship date is inactive, used through `USERELATIONSHIP` in *Net Sales by Ship Date*.
-- **Columns the report does not need stay in the source.** `CreatedAt`, `ModifiedAt`, the line ID and the customer's account owner are not loaded.
+- Sales is at order-line grain. One row per product on an order, because returns and price corrections happen per line. Amounts are stored after discount. Status (Open, Shipped, Returned, Cancelled) stays on the fact, and measures decide what counts: Net Sales is gross minus returns, and cancelled lines never count.
+- Targets are a second fact at month × account executive grain. It joins to Date on the first day of the month. The `Target` measure returns blank unless the date filter covers whole months, so a daily view never shows a misleading partial target.
+- Customer is a type 2 dimension. There is a surrogate `CustomerKey` per version, plus the business key `Customer ID` and validity dates. Each Sales row points at the version that was valid on the order date. Customer counts use `Customer ID`, never the surrogate key.
+- Date is a role-playing dimension. Order date is the active relationship and ship date is inactive, used through `USERELATIONSHIP` in *Net Sales by Ship Date*.
+- Columns the report does not need stay in the source. `CreatedAt`, `ModifiedAt`, the line ID and the customer's account owner are not loaded.
 
 ## Consequences
 
