@@ -220,6 +220,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Columns of net sales by month with a line for the monthly target.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   }

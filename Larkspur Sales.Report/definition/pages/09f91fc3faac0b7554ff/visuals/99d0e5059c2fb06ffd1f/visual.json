@@ -256,6 +256,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Table of year-to-date net sales, target, attainment, variance and rank for each account executive, grouped by regional manager.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },

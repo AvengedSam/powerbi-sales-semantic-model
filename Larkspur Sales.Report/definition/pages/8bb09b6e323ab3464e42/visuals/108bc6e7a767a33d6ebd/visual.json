@@ -147,6 +147,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bars of year-to-date gross margin percentage for each product category.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },

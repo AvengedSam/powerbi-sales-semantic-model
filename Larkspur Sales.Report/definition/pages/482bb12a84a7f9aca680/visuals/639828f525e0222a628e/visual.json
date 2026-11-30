@@ -47,6 +47,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Net sales growth, year to date against the same period last year.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },

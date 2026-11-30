@@ -193,6 +193,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Columns of year-to-date net sales by subcategory, highest first, with a line for the cumulative share of sales.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },

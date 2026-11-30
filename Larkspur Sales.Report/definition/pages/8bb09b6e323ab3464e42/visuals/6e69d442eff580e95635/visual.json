@@ -216,6 +216,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Matrix of net sales, gross margin, average discount and return rate by category and subcategory.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },

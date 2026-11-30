@@ -147,6 +147,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bars of year-to-date target attainment for each account executive.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },

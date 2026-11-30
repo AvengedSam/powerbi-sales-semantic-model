@@ -1,5 +1,5 @@
 {
-  "name": "Larkspur-836dcba7.json",
+  "name": "Larkspur-a82c1f5c.json",
   "dataColors": [
     "#1D4E89",
     "#E0912F",
@@ -14,7 +14,7 @@
   "neutral": "#E0912F",
   "bad": "#C8553D",
   "foreground": "#1E293B",
-  "foregroundNeutralSecondary": "#64748B",
+  "foregroundNeutralSecondary": "#556275",
   "foregroundNeutralTertiary": "#94A3B8",
   "background": "#FFFFFF",
   "backgroundLight": "#F1F5F9",
@@ -39,7 +39,7 @@
     "label": {
       "fontSize": 10,
       "fontFace": "Segoe UI",
-      "color": "#64748B"
+      "color": "#556275"
     }
   },
   "visualStyles": {

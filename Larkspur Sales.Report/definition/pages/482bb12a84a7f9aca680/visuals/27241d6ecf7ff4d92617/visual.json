@@ -88,6 +88,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Year-to-date net sales, gross margin, target attainment and active customers.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },

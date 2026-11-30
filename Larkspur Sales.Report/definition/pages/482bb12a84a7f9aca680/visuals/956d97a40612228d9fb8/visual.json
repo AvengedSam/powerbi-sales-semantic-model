@@ -161,6 +161,19 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bars of year-to-date net sales for each customer region.'"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },

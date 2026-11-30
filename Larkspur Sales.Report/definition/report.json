@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "Larkspur-836dcba7.json",
+      "name": "Larkspur-a82c1f5c.json",
       "reportVersionAtImport": {
         "visual": "2.11.0",
         "report": "3.4.0",
@@ -37,8 +37,8 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "Larkspur-836dcba7.json",
-          "path": "Larkspur-836dcba7.json",
+          "name": "Larkspur-a82c1f5c.json",
+          "path": "Larkspur-a82c1f5c.json",
           "type": "CustomTheme"
         }
       ]
