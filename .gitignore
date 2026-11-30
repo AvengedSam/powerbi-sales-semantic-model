@@ -1,0 +1,7 @@
+# Power BI Desktop local state (per user, per machine)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Python
+__pycache__/
+*.pyc

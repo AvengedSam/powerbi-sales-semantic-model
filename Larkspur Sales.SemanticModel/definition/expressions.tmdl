@@ -1,0 +1,55 @@
+/// Base URL of the folder that holds the CSV files, ending with a slash. Defaults to this repository on GitHub. For offline work, serve the data folder locally (python -m http.server 8765 --directory data) and set this to http://localhost:8765/.
+expression DataRoot = "https://raw.githubusercontent.com/AvengedSam/powerbi-sales-semantic-model/main/data/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	queryGroup: Parameters
+
+	annotation PBI_ResultType = Text
+
+/// Start of the incremental refresh window (inclusive). The service overrides it per partition.
+expression RangeStart = #datetime(2023, 1, 1, 0, 0, 0) meta [IsParameterQuery=true, Type="DateTime", IsParameterQueryRequired=true]
+	queryGroup: Parameters
+
+	annotation PBI_ResultType = DateTime
+
+/// End of the incremental refresh window (exclusive). The service overrides it per partition.
+expression RangeEnd = #datetime(2026, 11, 1, 0, 0, 0) meta [IsParameterQuery=true, Type="DateTime", IsParameterQueryRequired=true]
+	queryGroup: Parameters
+
+	annotation PBI_ResultType = DateTime
+
+/// Reads one CSV file from DataRoot and promotes its header row. The base URL stays a static parameter and only RelativePath varies, so the Power BI service can resolve the data source and refresh without a gateway.
+expression ReadCsv =
+		(fileName as text) as table =>
+		let
+		    Content = Web.Contents(DataRoot, [RelativePath = fileName]),
+		    Parsed = Csv.Document(Content, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    WithHeaders = Table.PromoteHeaders(Parsed, [PromoteAllScalars = true])
+		in
+		    WithHeaders
+	queryGroup: 'Source Queries'
+
+	annotation PBI_ResultType = Function
+
+/// Every order line with source types applied, including the ModifiedAt change-tracking column. Not loaded: the Sales partitions filter it by RangeStart/RangeEnd and the refresh policy polls its ModifiedAt.
+expression SalesSource =
+		let
+		    Source = ReadCsv("Sales.csv"),
+		    BlankShipDatesAsNull = Table.ReplaceValue(Source, "", null, Replacer.ReplaceValue, {"ShipDate"}),
+		    Typed = Table.TransformColumnTypes(
+		        BlankShipDatesAsNull,
+		        {
+		            {"OrderLineID", Int64.Type}, {"OrderNumber", type text}, {"OrderLine", Int64.Type},
+		            {"OrderDate", type datetime}, {"ShipDate", type date}, {"CustomerKey", Int64.Type},
+		            {"ProductKey", Int64.Type}, {"EmployeeKey", Int64.Type}, {"Quantity", Int64.Type},
+		            // DiscountPct uses fixed decimal (Currency.Type) to avoid floating-point rounding; it holds whole percentages
+		            {"UnitListPrice", Currency.Type}, {"DiscountPct", Currency.Type}, {"SalesAmount", Currency.Type},
+		            {"CostAmount", Currency.Type}, {"Status", type text}, {"CreatedAt", type datetime},
+		            {"ModifiedAt", type datetime}
+		        },
+		        "en-US"
+		    )
+		in
+		    Typed
+	queryGroup: 'Source Queries'
+
+	annotation PBI_ResultType = Table
+

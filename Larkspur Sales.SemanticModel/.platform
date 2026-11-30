@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Larkspur Sales"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e3504591-fd71-4114-a4df-206d06de81fe"
+  }
+}

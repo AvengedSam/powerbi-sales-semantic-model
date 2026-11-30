@@ -1,0 +1,114 @@
+/// Business customers as a type 2 slowly changing dimension: a customer whose segment changed has one row per version, each with its own CustomerKey and validity dates. Sales rows point at the version that was valid on the order date.
+table Customer
+
+	/// Surrogate key of the customer version.
+	column CustomerKey
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: CustomerKey
+
+	/// Business key of the customer, the same across versions. Count this, not CustomerKey.
+	column 'Customer ID'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	/// Registered company name.
+	column 'Customer Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+	/// Customer segment for this version: Enterprise, Mid-Market or SMB.
+	column Segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Segment
+
+	/// Industry the customer operates in.
+	column Industry
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Industry
+
+	/// City of the customer's main site.
+	column City
+		dataType: string
+		dataCategory: City
+		summarizeBy: none
+		sourceColumn: City
+
+	/// Country of the customer's main site.
+	column Country
+		dataType: string
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: Country
+
+	/// Sales region that owns the customer.
+	column Region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Region
+
+	/// First day this version applies.
+	column 'Valid From'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: ValidFrom
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Last day this version applies. 9999-12-31 for the current version.
+	column 'Valid To'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: ValidTo
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// True for the version that applies today.
+	column 'Is Current'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		summarizeBy: none
+		sourceColumn: IsCurrent
+
+	hierarchy Geography
+
+		level Region
+			column: Region
+
+		level Country
+			column: Country
+
+		level City
+			column: City
+
+	partition Customer = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("Customer.csv"),
+				    CurrentFlag = Table.TransformColumns(Source, {{"IsCurrent", each _ = "1", type logical}}),
+				    Typed = Table.TransformColumnTypes(
+				        CurrentFlag,
+				        {
+				            {"CustomerKey", Int64.Type}, {"CustomerID", type text}, {"CustomerName", type text},
+				            {"Segment", type text}, {"Industry", type text}, {"City", type text},
+				            {"Country", type text}, {"Region", type text}, {"ValidFrom", type date}, {"ValidTo", type date}
+				        },
+				        "en-US"
+				    ),
+				    ModelColumns = Table.RemoveColumns(Typed, {"AccountOwnerKey"})
+				in
+				    ModelColumns
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.1.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Larkspur Sales"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "97fdd913-6cc7-4a2a-96f3-65183a9c5efb"
+  }
+}

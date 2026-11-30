@@ -1,0 +1,66 @@
+ProductKey,SKU,ProductName,Brand,Subcategory,Category,ListPrice,StandardCost,LaunchDate
+1,CMP-0001,Arvo Ultrabook 13,Arvo,Laptops,Computing,1920.10,1555.28,2021-01-01
+2,CMP-0002,Kestrel Ultrabook 14,Kestrel,Laptops,Computing,2307.70,1675.39,2021-01-01
+3,CMP-0003,Arvo Workstation 15,Arvo,Laptops,Computing,2238.52,1660.98,2021-01-01
+4,CMP-0004,Kestrel Rugged 14,Kestrel,Laptops,Computing,2308.74,1833.14,2021-01-01
+5,CMP-0005,Kestrel Business 16,Kestrel,Laptops,Computing,2018.43,1564.28,2021-01-01
+6,CMP-0006,Arvo Mini PC,Arvo,Desktops,Computing,1388.87,1047.21,2021-01-01
+7,CMP-0007,Kestrel Tower Pro,Kestrel,Desktops,Computing,1136.11,897.53,2021-01-01
+8,CMP-0008,Arvo Tower Max,Arvo,Desktops,Computing,1373.10,1006.48,2021-01-01
+9,CMP-0009,Kestrel Tower Max,Kestrel,Desktops,Computing,1444.42,1094.87,2021-01-01
+10,CMP-0010,Arvo All-in-One 27,Arvo,Desktops,Computing,555.38,409.87,2023-06-15
+11,CMP-0011,Kestrel Tab 10,Kestrel,Tablets,Computing,1033.64,803.14,2021-01-01
+12,CMP-0012,Arvo Tab 11 Pro,Arvo,Tablets,Computing,564.68,420.69,2021-01-01
+13,CMP-0013,Kestrel Tab 11 Pro,Kestrel,Tablets,Computing,480.41,369.44,2021-01-01
+14,CMP-0014,Arvo Rugged Tab 8,Arvo,Tablets,Computing,404.77,316.93,2021-01-01
+15,CMP-0015,Kestrel Rugged Tab 8,Kestrel,Tablets,Computing,693.91,524.60,2021-01-01
+16,PER-0001,Norra 24in FHD,Norra,Monitors,Peripherals,666.98,490.90,2023-07-15
+17,PER-0002,Quill 27in QHD,Quill,Monitors,Peripherals,673.24,451.74,2021-01-01
+18,PER-0003,Norra 27in QHD,Norra,Monitors,Peripherals,246.56,163.96,2021-01-01
+19,PER-0004,Kestrel 27in 4K,Kestrel,Monitors,Peripherals,709.52,464.03,2021-01-01
+20,PER-0005,Kestrel 34in Ultrawide,Kestrel,Monitors,Peripherals,361.75,257.57,2021-01-01
+21,PER-0006,Quill 34in Ultrawide,Quill,Monitors,Peripherals,188.95,136.80,2025-07-17
+22,PER-0007,Norra Wireless Combo,Norra,Keyboards and Mice,Peripherals,90.76,46.65,2021-01-01
+23,PER-0008,Quill Wireless Combo,Quill,Keyboards and Mice,Peripherals,106.05,57.16,2025-06-29
+24,PER-0009,Quill Ergo Keyboard,Quill,Keyboards and Mice,Peripherals,68.12,40.40,2021-01-01
+25,PER-0010,Norra Ergo Mouse,Norra,Keyboards and Mice,Peripherals,126.66,76.50,2021-01-01
+26,PER-0011,Norra Silent Mouse,Norra,Keyboards and Mice,Peripherals,104.97,53.22,2021-01-01
+27,PER-0012,Norra Laser Mono,Norra,Printers,Peripherals,1075.74,689.55,2021-01-01
+28,PER-0013,Norra Laser Colour,Norra,Printers,Peripherals,476.73,316.07,2021-01-01
+29,PER-0014,Norra Multifunction Pro,Norra,Printers,Peripherals,242.98,167.17,2021-01-01
+30,NET-0001,Pylon Branch Router,Pylon,Routers,Networking,698.04,453.73,2021-01-01
+31,NET-0002,Pylon Edge Router,Pylon,Routers,Networking,343.80,238.94,2026-05-21
+32,NET-0003,Pylon VPN Gateway,Pylon,Routers,Networking,1147.17,755.99,2021-01-01
+33,NET-0004,Tessera VPN Gateway,Tessera,Routers,Networking,707.17,463.90,2026-04-26
+34,NET-0005,Tessera 8-Port Smart,Tessera,Switches,Networking,1107.98,708.00,2021-01-01
+35,NET-0006,Pylon 24-Port Managed,Pylon,Switches,Networking,1725.03,1043.64,2023-01-11
+36,NET-0007,Tessera 24-Port Managed,Tessera,Switches,Networking,339.78,225.61,2025-10-29
+37,NET-0008,Pylon 48-Port Managed,Pylon,Switches,Networking,1085.83,724.25,2021-01-01
+38,NET-0009,Tessera 24-Port PoE,Tessera,Switches,Networking,1510.96,950.39,2023-09-29
+39,NET-0010,Pylon Access Point AX,Pylon,Wireless,Networking,324.33,215.36,2021-01-01
+40,NET-0011,Pylon Outdoor Access Point,Pylon,Wireless,Networking,218.98,145.40,2021-01-01
+41,NET-0012,Tessera Outdoor Access Point,Tessera,Wireless,Networking,683.50,447.69,2021-01-01
+42,NET-0013,Pylon Mesh Kit,Pylon,Wireless,Networking,568.92,366.38,2021-01-01
+43,NET-0014,Tessera Mesh Kit,Tessera,Wireless,Networking,608.30,403.91,2021-01-01
+44,STO-0001,Tessera SSD 1TB,Tessera,SSDs,Storage,190.29,131.87,2021-01-01
+45,STO-0002,Arvo SSD 1TB,Arvo,SSDs,Storage,403.65,256.72,2021-01-01
+46,STO-0003,Tessera SSD 2TB,Tessera,SSDs,Storage,238.45,144.02,2021-01-01
+47,STO-0004,Tessera NVMe 4TB,Tessera,SSDs,Storage,327.45,214.81,2021-01-01
+48,STO-0005,Tessera NAS 2-Bay,Tessera,NAS,Storage,2088.17,1430.40,2024-05-03
+49,STO-0006,Tessera NAS 4-Bay,Tessera,NAS,Storage,3184.44,2133.57,2021-01-01
+50,STO-0007,Arvo NAS 4-Bay,Arvo,NAS,Storage,603.72,396.64,2021-01-01
+51,STO-0008,Arvo NAS 8-Bay Rack,Arvo,NAS,Storage,2975.24,1984.49,2021-01-01
+52,SFT-0001,Lumio Office Suite Seat,Lumio,Productivity Licences,Software,362.75,214.75,2021-01-01
+53,SFT-0002,Quill Office Suite Seat,Quill,Productivity Licences,Software,135.54,79.02,2023-05-15
+54,SFT-0003,Quill Collaboration Seat,Quill,Productivity Licences,Software,132.00,78.41,2021-01-01
+55,SFT-0004,Quill PDF Pro Seat,Quill,Productivity Licences,Software,107.19,50.59,2021-01-01
+56,SFT-0005,Quill Endpoint Protect Seat,Quill,Security Licences,Software,183.58,90.69,2021-01-01
+57,SFT-0006,Quill Email Security Seat,Quill,Security Licences,Software,139.49,76.30,2021-01-01
+58,SFT-0007,Lumio Email Security Seat,Lumio,Security Licences,Software,47.92,27.84,2021-01-01
+59,SFT-0008,Lumio Cloud Backup Seat,Lumio,Security Licences,Software,115.18,63.00,2021-01-01
+60,SVC-0001,Larkspur Desk Setup,Larkspur,Installation,Services,1953.39,929.81,2021-01-01
+61,SVC-0002,Larkspur Network Install,Larkspur,Installation,Services,502.75,235.29,2021-01-01
+62,SVC-0003,Larkspur Site Survey,Larkspur,Installation,Services,1118.92,439.74,2021-01-01
+63,SVC-0004,Larkspur Support Basic,Larkspur,Support Plans,Services,806.16,262.00,2021-01-01
+64,SVC-0005,Larkspur Support Plus,Larkspur,Support Plans,Services,376.64,152.92,2021-01-01
+65,SVC-0006,Larkspur Support Premier,Larkspur,Support Plans,Services,287.17,128.94,2021-01-01

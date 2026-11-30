@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  data-tests:
+    name: Data generator tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check the committed data matches the generator and holds its integrity rules
+        run: python -m unittest discover -s tests -v
+
+  best-practice-analyzer:
+    name: Best Practice Analyzer
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Tabular Editor 2 and Microsoft's BPA rules
+        shell: pwsh
+        run: |
+          Invoke-WebRequest https://github.com/TabularEditor/TabularEditor/releases/latest/download/TabularEditor.Portable.zip -OutFile te.zip
+          Expand-Archive te.zip -DestinationPath te
+          Invoke-WebRequest https://raw.githubusercontent.com/microsoft/Analysis-Services/master/BestPracticeRules/BPARules.json -OutFile BPARules.json
+      - name: Analyse the semantic model
+        shell: powershell
+        run: ./ci/Invoke-BestPracticeAnalyzer.ps1 -ModelFolder "Larkspur Sales.SemanticModel/definition" -TabularEditorFolder te -RulesFile BPARules.json

@@ -1,0 +1,320 @@
+/// Order lines, one row per product on an order. Incremental refresh keeps 5 years in yearly partitions and refreshes the last 3 months in monthly partitions, but only those whose newest ModifiedAt has changed (returns and price corrections arrive weeks after the order).
+table Sales
+
+	/// Value of all order lines that were not cancelled, after discount. Includes lines that were later returned.
+	measure 'Gross Sales' =
+			CALCULATE (
+			    SUM ( Sales[Sales Amount] ),
+			    KEEPFILTERS ( Sales[Status] <> "Cancelled" )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+
+	/// Value of the order lines customers sent back.
+	measure Returns =
+			CALCULATE (
+			    SUM ( Sales[Sales Amount] ),
+			    KEEPFILTERS ( Sales[Status] = "Returned" )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+
+	/// Gross Sales minus Returns: the revenue the business keeps. The headline sales measure.
+	measure 'Net Sales' = [Gross Sales] - [Returns]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+
+	/// Net Sales counted on the ship date instead of the order date, through the inactive Sales[Ship Date] relationship. Open orders have no ship date and are left out.
+	measure 'Net Sales by Ship Date' =
+			CALCULATE (
+			    [Net Sales],
+			    USERELATIONSHIP ( Sales[Ship Date], 'Date'[Date] )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+
+	/// Number of orders that were not cancelled.
+	measure Orders =
+			CALCULATE (
+			    DISTINCTCOUNT ( Sales[Order Number] ),
+			    KEEPFILTERS ( Sales[Status] <> "Cancelled" )
+			)
+		formatString: #,0
+		displayFolder: Sales
+
+	/// Units sold, excluding cancelled and returned lines.
+	measure Units =
+			CALCULATE (
+			    SUM ( Sales[Quantity] ),
+			    KEEPFILTERS ( NOT Sales[Status] IN { "Cancelled", "Returned" } )
+			)
+		formatString: #,0
+		displayFolder: Sales
+
+	/// Net Sales per order.
+	measure 'Average Order Value' = DIVIDE ( [Net Sales], [Orders] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+
+	/// Discount given as a share of list value, weighted by line value (a simple average of Discount % would over-weight small lines).
+	measure 'Average Discount %' =
+			VAR ListValue =
+			    CALCULATE (
+			        SUMX ( Sales, Sales[Quantity] * Sales[Unit List Price] ),
+			        KEEPFILTERS ( Sales[Status] <> "Cancelled" )
+			    )
+			VAR DiscountValue =
+			    CALCULATE (
+			        SUMX ( Sales, Sales[Quantity] * Sales[Unit List Price] * Sales[Discount %] ),
+			        KEEPFILTERS ( Sales[Status] <> "Cancelled" )
+			    )
+			RETURN
+			    DIVIDE ( DiscountValue, ListValue )
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		displayFolder: Sales
+
+	/// Returns as a share of Gross Sales.
+	measure 'Return Rate' = DIVIDE ( [Returns], [Gross Sales] )
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		displayFolder: Sales
+
+	/// Standard cost of the units behind Net Sales.
+	measure Cost =
+			CALCULATE (
+			    SUM ( Sales[Cost Amount] ),
+			    KEEPFILTERS ( NOT Sales[Status] IN { "Cancelled", "Returned" } )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Margin
+
+	/// Net Sales minus Cost.
+	measure 'Gross Margin' = [Net Sales] - [Cost]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Margin
+
+	/// Gross Margin as a share of Net Sales.
+	measure 'Gross Margin %' = DIVIDE ( [Gross Margin], [Net Sales] )
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		displayFolder: Margin
+
+	/// Distinct customers with at least one order that was not cancelled. Counts business customers (Customer ID), not Customer rows, so a customer whose segment changed is counted once.
+	measure 'Active Customers' =
+			CALCULATE (
+			    COUNTROWS ( SUMMARIZE ( Sales, Customer[Customer ID] ) ),
+			    KEEPFILTERS ( Sales[Status] <> "Cancelled" )
+			)
+		formatString: #,0
+		displayFolder: Customers
+
+	/// Active customers in the period who had no order before the period started, under the same non-date filters (so with a Category filter it counts customers new to that category).
+	measure 'New Customers' =
+			VAR PeriodStart = MIN ( 'Date'[Date] )
+			VAR CustomersInPeriod =
+			    CALCULATETABLE (
+			        SUMMARIZE ( Sales, Customer[Customer ID] ),
+			        KEEPFILTERS ( Sales[Status] <> "Cancelled" )
+			    )
+			VAR CustomersBeforePeriod =
+			    CALCULATETABLE (
+			        SUMMARIZE ( Sales, Customer[Customer ID] ),
+			        Sales[Status] <> "Cancelled",
+			        REMOVEFILTERS ( 'Date' ),
+			        'Date'[Date] < PeriodStart
+			    )
+			RETURN
+			    COUNTROWS ( EXCEPT ( CustomersInPeriod, CustomersBeforePeriod ) )
+		formatString: #,0
+		displayFolder: Customers
+
+	/// Rank of each account executive by Net Sales (1 = highest). Under the Sales Hierarchy it ranks within the regional manager's team; on its own it ranks across all selected account executives. Blank above account-executive level and for people with no sales.
+	measure 'Account Executive Rank' =
+			VAR IsExecutiveRow = ISINSCOPE ( 'Sales Team'[Account Executive] )
+			VAR HasSales = NOT ISBLANK ( [Net Sales] )
+			RETURN
+			    IF (
+			        IsExecutiveRow && HasSales,
+			        RANK (
+			            DENSE,
+			            ALLSELECTED ( 'Sales Team'[Account Executive] ),
+			            ORDERBY ( [Net Sales], DESC )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: Ranking
+
+	/// Share of Net Sales from this item plus every item that sells more, within the current selection: the Pareto line. Works when the visual groups by Product Name or by Subcategory; blank otherwise. Variables are evaluated only when used, so only the branch in scope runs.
+	measure 'Cumulative Sales Share %' =
+			VAR CurrentSales = [Net Sales]
+			VAR SalesByProduct =
+			    ADDCOLUMNS ( ALLSELECTED ( Product[Product Name] ), "@NetSales", [Net Sales] )
+			VAR ProductShare =
+			    DIVIDE (
+			        SUMX ( FILTER ( SalesByProduct, [@NetSales] >= CurrentSales ), [@NetSales] ),
+			        SUMX ( SalesByProduct, [@NetSales] )
+			    )
+			VAR SalesBySubcategory =
+			    ADDCOLUMNS ( ALLSELECTED ( Product[Subcategory] ), "@NetSales", [Net Sales] )
+			VAR SubcategoryShare =
+			    DIVIDE (
+			        SUMX ( FILTER ( SalesBySubcategory, [@NetSales] >= CurrentSales ), [@NetSales] ),
+			        SUMX ( SalesBySubcategory, [@NetSales] )
+			    )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISINSCOPE ( Product[Product Name] ), ProductShare,
+			        ISINSCOPE ( Product[Subcategory] ), SubcategoryShare
+			    )
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		displayFolder: Ranking
+
+	/// Order number shared by every line of the same order.
+	column 'Order Number'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: OrderNumber
+
+	/// Line number within the order.
+	column 'Order Line'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: OrderLine
+
+	/// Date the order was placed. Active relationship to Date. Hidden: slice by the Date table instead.
+	column 'Order Date'
+		dataType: dateTime
+		isHidden
+		isAvailableInMdx: false
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Date the order left the warehouse. Blank for open and cancelled orders. Inactive relationship to Date, used by Net Sales by Ship Date.
+	column 'Ship Date'
+		dataType: dateTime
+		isHidden
+		isAvailableInMdx: false
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: ShipDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CustomerKey
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: CustomerKey
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+	column EmployeeKey
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: EmployeeKey
+
+	/// Units on the line.
+	column Quantity
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Quantity
+
+	/// List price per unit on the order date (list prices rise every 1 January).
+	column 'Unit List Price'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		summarizeBy: none
+		sourceColumn: UnitListPrice
+
+	/// Discount on the line, as a fraction of list price.
+	column 'Discount %'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		formatString: 0%;-0%;0%
+		summarizeBy: none
+		sourceColumn: DiscountPct
+
+	/// Line value after discount. Use the Sales measures rather than this column.
+	column 'Sales Amount'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		summarizeBy: none
+		sourceColumn: SalesAmount
+
+	/// Standard cost of the units on the line.
+	column 'Cost Amount'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		summarizeBy: none
+		sourceColumn: CostAmount
+
+	/// Line status in the source: Open, Shipped, Returned or Cancelled.
+	column Status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Status
+
+	refreshPolicy
+		policyType: basic
+		rollingWindowGranularity: year
+		rollingWindowPeriods: 5
+		incrementalGranularity: month
+		incrementalPeriods: 3
+		pollingExpression =
+				let
+				    InRefreshRange = Table.SelectRows(SalesSource, each [OrderDate] >= RangeStart and [OrderDate] < RangeEnd),
+				    LastChange = List.Max(InRefreshRange[ModifiedAt])
+				in
+				    LastChange
+		sourceExpression =
+				let
+				    InRefreshRange = Table.SelectRows(SalesSource, each [OrderDate] >= RangeStart and [OrderDate] < RangeEnd),
+				    ModelColumns = Table.SelectColumns(
+				        InRefreshRange,
+				        {"OrderNumber", "OrderLine", "OrderDate", "ShipDate", "CustomerKey", "ProductKey", "EmployeeKey",
+				         "Quantity", "UnitListPrice", "DiscountPct", "SalesAmount", "CostAmount", "Status"}
+				    ),
+				    OrderDateAsDate = Table.TransformColumnTypes(ModelColumns, {{"OrderDate", type date}})
+				in
+				    OrderDateAsDate
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    InRefreshRange = Table.SelectRows(SalesSource, each [OrderDate] >= RangeStart and [OrderDate] < RangeEnd),
+				    ModelColumns = Table.SelectColumns(
+				        InRefreshRange,
+				        {"OrderNumber", "OrderLine", "OrderDate", "ShipDate", "CustomerKey", "ProductKey", "EmployeeKey",
+				         "Quantity", "UnitListPrice", "DiscountPct", "SalesAmount", "CostAmount", "Status"}
+				    ),
+				    OrderDateAsDate = Table.TransformColumnTypes(ModelColumns, {{"OrderDate", type date}})
+				in
+				    OrderDateAsDate
+
+	annotation PBI_ResultType = Table
+

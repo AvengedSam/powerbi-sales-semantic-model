@@ -1,0 +1,108 @@
+/// Calculation group that applies time intelligence to any measure. Period-to-date and prior-year items stop at the last day with sales, so a part-finished year compares like for like with the same days last year.
+table 'Time Intelligence'
+
+	calculationGroup
+		precedence: 10
+
+		/// The measure as it is, with no time shift.
+		calculationItem Current = SELECTEDMEASURE ()
+			ordinal: 0
+
+		/// Month to date, up to the last day with sales.
+		calculationItem MTD =
+				CALCULATE (
+				    SELECTEDMEASURE (),
+				    DATESMTD ( 'Date'[Date] ),
+				    'Date'[Has Sales] = TRUE ()
+				)
+			ordinal: 1
+
+		/// Quarter to date, up to the last day with sales.
+		calculationItem QTD =
+				CALCULATE (
+				    SELECTEDMEASURE (),
+				    DATESQTD ( 'Date'[Date] ),
+				    'Date'[Has Sales] = TRUE ()
+				)
+			ordinal: 2
+
+		/// Year to date, up to the last day with sales.
+		calculationItem YTD =
+				CALCULATE (
+				    SELECTEDMEASURE (),
+				    DATESYTD ( 'Date'[Date] ),
+				    'Date'[Has Sales] = TRUE ()
+				)
+			ordinal: 3
+
+		/// Same period last year, limited to the days that have sales this year.
+		calculationItem PY =
+				VAR DaysWithSales = CALCULATETABLE ( VALUES ( 'Date'[Date] ), 'Date'[Has Sales] = TRUE () )
+				RETURN
+				    CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( DaysWithSales ) )
+			ordinal: 4
+
+		/// Year to date last year, up to the same day as this year's last day with sales.
+		calculationItem 'PY YTD' =
+				VAR DaysWithSalesYtd =
+				    CALCULATETABLE ( DATESYTD ( 'Date'[Date] ), 'Date'[Has Sales] = TRUE () )
+				RETURN
+				    CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( DaysWithSalesYtd ) )
+			ordinal: 5
+
+		/// Change against the same period last year, in the measure's own unit. Blank when either period is blank.
+		calculationItem YoY =
+				VAR DaysWithSales = CALCULATETABLE ( VALUES ( 'Date'[Date] ), 'Date'[Has Sales] = TRUE () )
+				VAR CurrentValue = CALCULATE ( SELECTEDMEASURE (), DaysWithSales )
+				VAR PriorValue = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( DaysWithSales ) )
+				RETURN
+				    IF ( NOT ISBLANK ( CurrentValue ) && NOT ISBLANK ( PriorValue ), CurrentValue - PriorValue )
+			ordinal: 6
+
+		/// Change against the same period last year, as a percentage of last year.
+		calculationItem 'YoY %' =
+				VAR DaysWithSales = CALCULATETABLE ( VALUES ( 'Date'[Date] ), 'Date'[Has Sales] = TRUE () )
+				VAR CurrentValue = CALCULATE ( SELECTEDMEASURE (), DaysWithSales )
+				VAR PriorValue = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( DaysWithSales ) )
+				RETURN
+				    IF ( NOT ISBLANK ( CurrentValue ) && NOT ISBLANK ( PriorValue ), DIVIDE ( CurrentValue - PriorValue, PriorValue ) )
+			ordinal: 7
+			formatStringDefinition = "+#,0.0%;-#,0.0%;#,0.0%"
+
+		/// The 12 months ending with the last month in the filter that has sales, so a whole-year filter on the current year shows the latest 12 months rather than months still to come.
+		calculationItem 'Rolling 12M' =
+				VAR LastDay = CALCULATE ( MAX ( 'Date'[Date] ), 'Date'[Has Sales] = TRUE () )
+				RETURN
+				    CALCULATE (
+				        SELECTEDMEASURE (),
+				        DATESINPERIOD ( 'Date'[Date], EOMONTH ( LastDay, 0 ), -12, MONTH )
+				    )
+			ordinal: 8
+
+		/// Year-to-date growth: this year to date against the same days last year, as a percentage. With no year filter it compares the latest year with sales, which plain YoY % cannot do because it would compare every year against every year shifted back.
+		calculationItem 'YoY % YTD' =
+				VAR DaysWithSalesYtd =
+				    CALCULATETABLE ( DATESYTD ( 'Date'[Date] ), 'Date'[Has Sales] = TRUE () )
+				VAR CurrentYtd = CALCULATE ( SELECTEDMEASURE (), DaysWithSalesYtd )
+				VAR PriorYtd = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( DaysWithSalesYtd ) )
+				RETURN
+				    IF ( NOT ISBLANK ( CurrentYtd ) && NOT ISBLANK ( PriorYtd ), DIVIDE ( CurrentYtd - PriorYtd, PriorYtd ) )
+			ordinal: 9
+			formatStringDefinition = "+#,0.0%;-#,0.0%;#,0.0%"
+
+	/// Pick one or more time calculations to apply to the measures in a visual.
+	column 'Time Calculation'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Name
+		sortByColumn: Ordinal
+
+	column Ordinal
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: Ordinal
+
+	partition 'Time Intelligence' = calculationGroup
+

@@ -1,0 +1,120 @@
+/// The sales organisation as a parent-child hierarchy (director, regional managers, account executives). The flattened level columns drive the Sales Hierarchy, and Path drives row-level security.
+table 'Sales Team'
+
+	/// Employee identifier. Keeps its attribute hierarchy (IsAvailableInMdx) because LOOKUPVALUE and PATH in the calculated columns search on it.
+	column EmployeeKey
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: EmployeeKey
+
+		annotation BestPracticeAnalyzer_IgnoreRules = {"RuleIDs":["ISAVAILABLEINMDX_FALSE_NONATTRIBUTE_COLUMNS"]}
+
+	/// Full name.
+	column 'Employee Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: EmployeeName
+
+	/// Job title.
+	column 'Job Title'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: JobTitle
+
+	/// EmployeeKey of the line manager. Blank for the sales director. Keeps its attribute hierarchy because PATH reads it.
+	column ManagerKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: ManagerKey
+
+		annotation BestPracticeAnalyzer_IgnoreRules = {"RuleIDs":["ISAVAILABLEINMDX_FALSE_NONATTRIBUTE_COLUMNS"]}
+
+	/// Sign-in name. Row-level security matches it to USERPRINCIPALNAME().
+	column Email
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Email
+
+	/// Sales region the employee covers. Global for the director.
+	column Region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Region
+
+	/// Date the employee joined.
+	column 'Hire Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: HireDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Chain of EmployeeKeys from the director down to this employee, separated by |. Used by row-level security and the level columns.
+	column Path = PATH ( 'Sales Team'[EmployeeKey], 'Sales Team'[ManagerKey] )
+		dataType: string
+		isHidden
+		isAvailableInMdx: false
+		summarizeBy: none
+
+	/// Level 1 of the hierarchy: the sales director this employee rolls up to.
+	column 'Sales Director' =
+			VAR DirectorKey = PATHITEM ( 'Sales Team'[Path], 1, INTEGER )
+			RETURN
+			    LOOKUPVALUE ( 'Sales Team'[Employee Name], 'Sales Team'[EmployeeKey], DirectorKey )
+		dataType: string
+		summarizeBy: none
+
+	/// Level 2 of the hierarchy: the regional manager. Blank for the director.
+	column 'Regional Manager' =
+			VAR ManagerKeyAtLevel2 = PATHITEM ( 'Sales Team'[Path], 2, INTEGER )
+			RETURN
+			    LOOKUPVALUE ( 'Sales Team'[Employee Name], 'Sales Team'[EmployeeKey], ManagerKeyAtLevel2 )
+		dataType: string
+		summarizeBy: none
+
+	/// Level 3 of the hierarchy: the account executive. Blank for managers and the director.
+	column 'Account Executive' =
+			VAR ExecutiveKey = PATHITEM ( 'Sales Team'[Path], 3, INTEGER )
+			RETURN
+			    LOOKUPVALUE ( 'Sales Team'[Employee Name], 'Sales Team'[EmployeeKey], ExecutiveKey )
+		dataType: string
+		summarizeBy: none
+
+	/// Director > regional manager > account executive. Blank lower levels are hidden, so managers do not show an empty child row.
+	hierarchy 'Sales Hierarchy'
+		hideMembers: hideBlankMembers
+
+		level 'Sales Director'
+			column: 'Sales Director'
+
+		level 'Regional Manager'
+			column: 'Regional Manager'
+
+		level 'Account Executive'
+			column: 'Account Executive'
+
+	partition 'Sales Team' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("SalesTeam.csv"),
+				    BlankManagerAsNull = Table.ReplaceValue(Source, "", null, Replacer.ReplaceValue, {"ManagerKey"}),
+				    Typed = Table.TransformColumnTypes(
+				        BlankManagerAsNull,
+				        {
+				            {"EmployeeKey", Int64.Type}, {"EmployeeName", type text}, {"JobTitle", type text},
+				            {"ManagerKey", Int64.Type}, {"Email", type text}, {"Region", type text}, {"HireDate", type date}
+				        },
+				        "en-US"
+				    )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

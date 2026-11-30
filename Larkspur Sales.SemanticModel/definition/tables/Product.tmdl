@@ -1,0 +1,95 @@
+/// Products and services in the catalogue, one row per SKU.
+table Product
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+	/// Stock-keeping unit code.
+	column SKU
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SKU
+
+	/// Brand and product line.
+	column 'Product Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ProductName
+
+	/// Manufacturer brand.
+	column Brand
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Brand
+
+	/// Product subcategory, for example Laptops or Switches.
+	column Subcategory
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Subcategory
+
+	/// Product category: Computing, Peripherals, Networking, Storage, Software or Services.
+	column Category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Category
+
+	/// Current list price per unit.
+	column 'List Price'
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		summarizeBy: none
+		sourceColumn: ListPrice
+
+	/// Current standard cost per unit.
+	column 'Standard Cost'
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		summarizeBy: none
+		sourceColumn: StandardCost
+
+	/// Date the product went on sale.
+	column 'Launch Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: LaunchDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	hierarchy 'Product Hierarchy'
+
+		level Category
+			column: Category
+
+		level Subcategory
+			column: Subcategory
+
+		level 'Product Name'
+			column: 'Product Name'
+
+	partition Product = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("Product.csv"),
+				    Typed = Table.TransformColumnTypes(
+				        Source,
+				        {
+				            {"ProductKey", Int64.Type}, {"SKU", type text}, {"ProductName", type text}, {"Brand", type text},
+				            {"Subcategory", type text}, {"Category", type text}, {"ListPrice", Currency.Type},
+				            {"StandardCost", Currency.Type}, {"LaunchDate", type date}
+				        },
+				        "en-US"
+				    )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

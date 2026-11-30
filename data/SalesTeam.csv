@@ -1,0 +1,29 @@
+EmployeeKey,EmployeeName,JobTitle,ManagerKey,Email,Region,HireDate
+1,Laura Kim,Sales Director,,laura.kim@larkspur.example,Global,2019-04-01
+2,Farah Schmidt,Regional Sales Manager,1,farah.schmidt@larkspur.example,North America,2020-05-01
+3,Mateo Gupta,Senior Account Executive,2,mateo.gupta@larkspur.example,North America,2020-05-03
+4,Alejandro Singh,Senior Account Executive,2,alejandro.singh@larkspur.example,North America,2019-09-16
+5,Jonas Kim,Account Executive,2,jonas.kim@larkspur.example,North America,2022-06-15
+6,Emma Weber,Account Executive,2,emma.weber@larkspur.example,North America,2022-01-29
+7,Hannah Perez,Account Executive,2,hannah.perez@larkspur.example,North America,2020-08-25
+8,Samuel Eriksen,Account Executive,2,samuel.eriksen@larkspur.example,North America,2020-05-22
+9,Kenji Fischer,Account Executive,2,kenji.fischer@larkspur.example,North America,2025-09-01
+10,Emma Hayes,Regional Sales Manager,1,emma.hayes@larkspur.example,EMEA,2020-06-24
+11,Daniel Patel,Senior Account Executive,10,daniel.patel@larkspur.example,EMEA,2022-08-26
+12,Noah Torres,Senior Account Executive,10,noah.torres@larkspur.example,EMEA,2020-12-15
+13,Mateo Torres,Account Executive,10,mateo.torres@larkspur.example,EMEA,2022-06-21
+14,Maya Weber,Account Executive,10,maya.weber@larkspur.example,EMEA,2022-10-19
+15,Wei Hayes,Account Executive,10,wei.hayes@larkspur.example,EMEA,2021-08-26
+16,Hiroshi Chandra,Account Executive,10,hiroshi.chandra@larkspur.example,EMEA,2020-01-26
+17,Ana Nakamura,Regional Sales Manager,1,ana.nakamura@larkspur.example,APAC,2020-07-11
+18,Meera Garcia,Senior Account Executive,17,meera.garcia@larkspur.example,APAC,2019-11-26
+19,Camille Laurent,Senior Account Executive,17,camille.laurent@larkspur.example,APAC,2022-02-10
+20,Elena Nakamura,Account Executive,17,elena.nakamura@larkspur.example,APAC,2019-10-09
+21,Sakura Zhang,Account Executive,17,sakura.zhang@larkspur.example,APAC,2022-03-30
+22,Amelia Kim,Account Executive,17,amelia.kim@larkspur.example,APAC,2020-02-07
+23,Maya Rossi,Account Executive,17,maya.rossi@larkspur.example,APAC,2025-03-01
+24,Mateo Perez,Regional Sales Manager,1,mateo.perez@larkspur.example,LATAM,2021-10-30
+25,Diego Chandra,Senior Account Executive,24,diego.chandra@larkspur.example,LATAM,2021-06-03
+26,Zara Zhang,Senior Account Executive,24,zara.zhang@larkspur.example,LATAM,2022-01-27
+27,Chen Nakamura,Account Executive,24,chen.nakamura@larkspur.example,LATAM,2021-12-07
+28,Alejandro Lopez,Account Executive,24,alejandro.lopez@larkspur.example,LATAM,2022-01-03

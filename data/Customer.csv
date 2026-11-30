@@ -1,0 +1,464 @@
+CustomerKey,CustomerID,CustomerName,Segment,Industry,City,Country,Region,AccountOwnerKey,ValidFrom,ValidTo,IsCurrent
+1,C00001,Driftwood Transport Inc.,Enterprise,Logistics,Toronto,Canada,North America,5,2023-01-01,9999-12-31,1
+2,C00002,Sable Hotels Pty Ltd,Mid-Market,Hospitality,Melbourne,Australia,APAC,20,2023-01-01,9999-12-31,1
+3,C00003,Lantern Transport Inc.,Mid-Market,Logistics,Austin,United States,North America,4,2026-08-14,9999-12-31,1
+4,C00004,Westbrook Clinics Inc.,SMB,Healthcare,Chicago,United States,North America,7,2023-01-01,9999-12-31,1
+5,C00005,Pinnacle Health SAS,SMB,Healthcare,Lyon,France,EMEA,13,2023-01-01,9999-12-31,1
+6,C00006,Birch Industries Inc.,SMB,Manufacturing,Vancouver,Canada,North America,3,2023-06-07,9999-12-31,1
+7,C00007,Keystone Schools Ltd,SMB,Education,Manchester,United Kingdom,EMEA,11,2023-01-01,9999-12-31,1
+8,C00008,Beacon Health Pvt Ltd,Mid-Market,Healthcare,Mumbai,India,APAC,22,2025-06-18,9999-12-31,1
+9,C00009,Westbrook Fabrication Inc.,SMB,Manufacturing,Vancouver,Canada,North America,7,2023-01-01,9999-12-31,1
+10,C00010,Tidewater Outfitters Pty Ltd,Mid-Market,Retail,Melbourne,Australia,APAC,21,2023-01-01,9999-12-31,1
+11,C00011,Sable Health Inc.,Mid-Market,Healthcare,Vancouver,Canada,North America,3,2025-05-17,9999-12-31,1
+12,C00012,Copper Academy Inc.,SMB,Education,Toronto,Canada,North America,3,2023-01-01,9999-12-31,1
+13,C00013,Vantage Logistics Pvt Ltd,SMB,Logistics,Mumbai,India,APAC,22,2023-11-12,9999-12-31,1
+14,C00014,Pinnacle Schools B.V.,Mid-Market,Education,Amsterdam,Netherlands,EMEA,14,2023-01-01,9999-12-31,1
+15,C00015,Summit Freight S.A. de C.V.,SMB,Logistics,Mexico City,Mexico,LATAM,28,2023-01-01,9999-12-31,1
+16,C00016,Birch Advisors Inc.,SMB,Financial Services,Austin,United States,North America,3,2023-01-01,9999-12-31,1
+17,C00017,Pinnacle Advisors Inc.,SMB,Financial Services,Austin,United States,North America,4,2023-01-01,9999-12-31,1
+18,C00018,Riverbend Hospitality S.A. de C.V.,Mid-Market,Hospitality,Mexico City,Mexico,LATAM,27,2023-01-01,9999-12-31,1
+19,C00019,Beacon Clinics Inc.,SMB,Healthcare,Toronto,Canada,North America,4,2025-08-25,9999-12-31,1
+20,C00020,Falcon Capital Ltd,SMB,Financial Services,London,United Kingdom,EMEA,15,2023-01-01,9999-12-31,1
+21,C00021,Oakridge Schools Inc.,SMB,Education,Chicago,United States,North America,7,2025-07-25,9999-12-31,1
+22,C00022,Amber Resorts GmbH,SMB,Hospitality,Munich,Germany,EMEA,12,2023-01-01,2025-05-07,0
+23,C00022,Amber Resorts GmbH,Mid-Market,Hospitality,Munich,Germany,EMEA,12,2025-05-08,9999-12-31,1
+24,C00023,Beacon Authority Inc.,Enterprise,Public Sector,Atlanta,United States,North America,8,2023-01-01,9999-12-31,1
+25,C00024,Tidewater Outfitters Pte Ltd,SMB,Retail,Singapore,Singapore,APAC,20,2023-10-01,9999-12-31,1
+26,C00025,Copper Health K.K.,SMB,Healthcare,Osaka,Japan,APAC,18,2025-07-26,9999-12-31,1
+27,C00026,Redwood Labs Inc.,Mid-Market,Technology,Vancouver,Canada,North America,5,2023-01-01,9999-12-31,1
+28,C00027,Maple Stores Pte Ltd,Mid-Market,Retail,Singapore,Singapore,APAC,21,2025-06-19,9999-12-31,1
+29,C00028,Orchard Retail Pte Ltd,SMB,Retail,Singapore,Singapore,APAC,19,2023-01-01,9999-12-31,1
+30,C00029,Timber Authority Inc.,SMB,Public Sector,Vancouver,Canada,North America,5,2023-01-01,9999-12-31,1
+31,C00030,Westbrook Capital SpA,SMB,Financial Services,Santiago,Chile,LATAM,27,2023-01-01,9999-12-31,1
+32,C00031,Beacon Council Inc.,Mid-Market,Public Sector,Austin,United States,North America,5,2023-01-01,9999-12-31,1
+33,C00032,Maple Freight Inc.,Mid-Market,Logistics,Atlanta,United States,North America,5,2026-03-21,9999-12-31,1
+34,C00033,Ridgeline Medical Inc.,SMB,Healthcare,Chicago,United States,North America,5,2023-01-01,9999-12-31,1
+35,C00034,Cobalt Academy Inc.,SMB,Education,Vancouver,Canada,North America,8,2025-07-14,2026-04-22,0
+36,C00034,Cobalt Academy Inc.,Mid-Market,Education,Vancouver,Canada,North America,8,2026-04-23,9999-12-31,1
+37,C00035,Driftwood Advisors Ltd,SMB,Financial Services,Manchester,United Kingdom,EMEA,13,2026-07-30,9999-12-31,1
+38,C00036,Atlas Public Works Inc.,Mid-Market,Public Sector,Austin,United States,North America,7,2025-01-25,9999-12-31,1
+39,C00037,Oakridge Labs Inc.,SMB,Technology,Vancouver,Canada,North America,5,2023-06-01,9999-12-31,1
+40,C00038,Westbrook Digital Pte Ltd,SMB,Technology,Singapore,Singapore,APAC,21,2023-01-01,9999-12-31,1
+41,C00039,Driftwood Clinics Pty Ltd,SMB,Healthcare,Melbourne,Australia,APAC,22,2024-04-06,9999-12-31,1
+42,C00040,Vantage Advisors Inc.,SMB,Financial Services,Toronto,Canada,North America,7,2023-01-01,9999-12-31,1
+43,C00041,Brightwater Manufacturing SAS,SMB,Manufacturing,Paris,France,EMEA,12,2026-03-27,9999-12-31,1
+44,C00042,Redwood Capital B.V.,SMB,Financial Services,Amsterdam,Netherlands,EMEA,11,2025-04-11,9999-12-31,1
+45,C00043,Timber Logistics B.V.,SMB,Logistics,Amsterdam,Netherlands,EMEA,16,2023-01-01,9999-12-31,1
+46,C00044,Granite Freight SAS,Enterprise,Logistics,Paris,France,EMEA,12,2023-01-01,9999-12-31,1
+47,C00045,Driftwood Learning Inc.,SMB,Education,Vancouver,Canada,North America,4,2024-10-02,9999-12-31,1
+48,C00046,Brightwater Industries SAS,SMB,Manufacturing,Lyon,France,EMEA,12,2023-01-01,2024-11-26,0
+49,C00046,Brightwater Industries SAS,Mid-Market,Manufacturing,Lyon,France,EMEA,12,2024-11-27,9999-12-31,1
+50,C00047,Amber Systems B.V.,Mid-Market,Technology,Amsterdam,Netherlands,EMEA,16,2023-01-01,9999-12-31,1
+51,C00048,Stonebridge Freight Inc.,Mid-Market,Logistics,Austin,United States,North America,7,2023-01-01,9999-12-31,1
+52,C00049,Northgate Stores Pvt Ltd,SMB,Retail,Pune,India,APAC,20,2024-11-25,9999-12-31,1
+53,C00050,Copper Fabrication Ltd,Mid-Market,Manufacturing,London,United Kingdom,EMEA,14,2023-01-01,9999-12-31,1
+54,C00051,Vantage Resorts Inc.,SMB,Hospitality,Toronto,Canada,North America,9,2026-04-30,9999-12-31,1
+55,C00052,Lakeside Transport B.V.,SMB,Logistics,Amsterdam,Netherlands,EMEA,13,2023-01-01,9999-12-31,1
+56,C00053,Harbor Authority Pvt Ltd,Enterprise,Public Sector,Mumbai,India,APAC,23,2026-03-30,9999-12-31,1
+57,C00054,Beacon Schools B.V.,Mid-Market,Education,Amsterdam,Netherlands,EMEA,14,2023-08-14,9999-12-31,1
+58,C00055,Copper Fabrication K.K.,SMB,Manufacturing,Osaka,Japan,APAC,21,2023-01-01,9999-12-31,1
+59,C00056,Vantage Finance Inc.,Mid-Market,Financial Services,Vancouver,Canada,North America,7,2023-01-01,9999-12-31,1
+60,C00057,Keystone Public Works S.A. de C.V.,Mid-Market,Public Sector,Mexico City,Mexico,LATAM,27,2023-01-01,9999-12-31,1
+61,C00058,Ironwood Health B.V.,SMB,Healthcare,Amsterdam,Netherlands,EMEA,13,2023-01-01,9999-12-31,1
+62,C00059,Highland Digital Pty Ltd,Mid-Market,Technology,Sydney,Australia,APAC,22,2023-10-09,2026-08-19,0
+63,C00059,Highland Digital Pty Ltd,Enterprise,Technology,Sydney,Australia,APAC,22,2026-08-20,9999-12-31,1
+64,C00060,Oakridge Stores GmbH,Enterprise,Retail,Berlin,Germany,EMEA,12,2023-07-25,9999-12-31,1
+65,C00061,Redwood Authority GmbH,Mid-Market,Public Sector,Munich,Germany,EMEA,13,2023-01-01,2023-10-30,0
+66,C00061,Redwood Authority GmbH,Enterprise,Public Sector,Munich,Germany,EMEA,13,2023-10-31,9999-12-31,1
+67,C00062,Oakridge Health GmbH,SMB,Healthcare,Berlin,Germany,EMEA,14,2023-03-16,9999-12-31,1
+68,C00063,Juniper Fabrication Pte Ltd,SMB,Manufacturing,Singapore,Singapore,APAC,22,2024-11-17,9999-12-31,1
+69,C00064,Cobalt Learning Inc.,SMB,Education,Vancouver,Canada,North America,5,2023-01-01,2025-03-20,0
+70,C00064,Cobalt Learning Inc.,Mid-Market,Education,Vancouver,Canada,North America,5,2025-03-21,9999-12-31,1
+71,C00065,Orchard Resorts Pty Ltd,Mid-Market,Hospitality,Sydney,Australia,APAC,18,2023-01-01,9999-12-31,1
+72,C00066,Meridian Capital Inc.,Mid-Market,Financial Services,Chicago,United States,North America,5,2023-01-01,9999-12-31,1
+73,C00067,Cobalt Industries Inc.,SMB,Manufacturing,Toronto,Canada,North America,7,2023-01-01,9999-12-31,1
+74,C00068,Maple Advisors Pvt Ltd,Mid-Market,Financial Services,Mumbai,India,APAC,21,2023-01-01,9999-12-31,1
+75,C00069,Falcon Systems B.V.,SMB,Technology,Amsterdam,Netherlands,EMEA,11,2026-05-05,9999-12-31,1
+76,C00070,Riverbend Systems Inc.,SMB,Technology,Chicago,United States,North America,7,2023-11-03,9999-12-31,1
+77,C00071,Pinnacle Systems K.K.,SMB,Technology,Tokyo,Japan,APAC,21,2023-01-01,9999-12-31,1
+78,C00072,Harbor Hotels SAS,SMB,Hospitality,Paris,France,EMEA,13,2026-03-30,9999-12-31,1
+79,C00073,Ironwood Industries Inc.,SMB,Manufacturing,Atlanta,United States,North America,8,2023-01-01,9999-12-31,1
+80,C00074,Meridian Hotels B.V.,SMB,Hospitality,Amsterdam,Netherlands,EMEA,12,2026-09-17,9999-12-31,1
+81,C00075,Amber Academy Inc.,SMB,Education,Toronto,Canada,North America,7,2025-08-06,9999-12-31,1
+82,C00076,Highland Health Inc.,SMB,Healthcare,Vancouver,Canada,North America,6,2023-08-20,9999-12-31,1
+83,C00077,Cedar Outfitters Ltda,Mid-Market,Retail,Sao Paulo,Brazil,LATAM,25,2023-01-01,2025-10-14,0
+84,C00077,Cedar Outfitters Ltda,Enterprise,Retail,Sao Paulo,Brazil,LATAM,25,2025-10-15,9999-12-31,1
+85,C00078,Riverbend Clinics Inc.,Mid-Market,Healthcare,Chicago,United States,North America,7,2023-01-01,9999-12-31,1
+86,C00079,Crescent Advisors SAS,Enterprise,Financial Services,Paris,France,EMEA,13,2023-01-01,9999-12-31,1
+87,C00080,Stonebridge Hospitality SpA,SMB,Hospitality,Santiago,Chile,LATAM,28,2023-01-01,9999-12-31,1
+88,C00081,Ember Resorts GmbH,SMB,Hospitality,Munich,Germany,EMEA,13,2023-01-01,9999-12-31,1
+89,C00082,Stonebridge Resorts Ltd,Mid-Market,Hospitality,Manchester,United Kingdom,EMEA,12,2023-01-01,2025-11-06,0
+90,C00082,Stonebridge Resorts Ltd,Enterprise,Hospitality,Manchester,United Kingdom,EMEA,12,2025-11-07,9999-12-31,1
+91,C00083,Birch Learning Pvt Ltd,SMB,Education,Mumbai,India,APAC,18,2023-01-01,9999-12-31,1
+92,C00084,Lakeside Learning Pty Ltd,SMB,Education,Melbourne,Australia,APAC,19,2023-02-01,2026-02-04,0
+93,C00084,Lakeside Learning Pty Ltd,Mid-Market,Education,Melbourne,Australia,APAC,19,2026-02-05,9999-12-31,1
+94,C00085,Granite Resorts SpA,SMB,Hospitality,Santiago,Chile,LATAM,28,2023-01-01,9999-12-31,1
+95,C00086,Redwood Stores Inc.,SMB,Retail,Vancouver,Canada,North America,3,2025-01-29,9999-12-31,1
+96,C00087,Crescent Capital Inc.,SMB,Financial Services,Vancouver,Canada,North America,4,2023-01-01,9999-12-31,1
+97,C00088,Quarry Council Pte Ltd,SMB,Public Sector,Singapore,Singapore,APAC,22,2024-12-22,9999-12-31,1
+98,C00089,Birch Retail Ltd,Enterprise,Retail,London,United Kingdom,EMEA,12,2023-01-01,9999-12-31,1
+99,C00090,Birch Transport Inc.,SMB,Logistics,Atlanta,United States,North America,8,2026-06-16,9999-12-31,1
+100,C00091,Highland Digital Ltd,SMB,Technology,London,United Kingdom,EMEA,16,2023-02-05,9999-12-31,1
+101,C00092,Crescent Systems Ltda,Mid-Market,Technology,Sao Paulo,Brazil,LATAM,27,2023-01-01,9999-12-31,1
+102,C00093,Fernhill Learning Inc.,SMB,Education,Vancouver,Canada,North America,8,2023-06-15,2025-11-26,0
+103,C00093,Fernhill Learning Inc.,Mid-Market,Education,Vancouver,Canada,North America,8,2025-11-27,9999-12-31,1
+104,C00094,Driftwood Manufacturing Inc.,SMB,Manufacturing,Toronto,Canada,North America,5,2023-01-01,9999-12-31,1
+105,C00095,Summit Learning Inc.,SMB,Education,Austin,United States,North America,8,2023-01-01,9999-12-31,1
+106,C00096,Atlas Logistics Ltd,Mid-Market,Logistics,London,United Kingdom,EMEA,13,2025-03-26,9999-12-31,1
+107,C00097,Copper Resorts K.K.,Enterprise,Hospitality,Osaka,Japan,APAC,20,2025-10-22,9999-12-31,1
+108,C00098,Keystone Hotels Ltd,SMB,Hospitality,Manchester,United Kingdom,EMEA,13,2025-07-11,9999-12-31,1
+109,C00099,Granite Advisors Inc.,SMB,Financial Services,Toronto,Canada,North America,6,2023-01-01,9999-12-31,1
+110,C00100,Brightwater Retail Pte Ltd,Mid-Market,Retail,Singapore,Singapore,APAC,20,2025-06-29,2026-06-03,0
+111,C00100,Brightwater Retail Pte Ltd,Enterprise,Retail,Singapore,Singapore,APAC,20,2026-06-04,9999-12-31,1
+112,C00101,Brightwater Industries B.V.,SMB,Manufacturing,Amsterdam,Netherlands,EMEA,13,2026-05-07,9999-12-31,1
+113,C00102,Driftwood Digital Ltd,Mid-Market,Technology,London,United Kingdom,EMEA,13,2023-01-01,9999-12-31,1
+114,C00103,Redwood Capital Inc.,SMB,Financial Services,Vancouver,Canada,North America,8,2023-01-01,9999-12-31,1
+115,C00104,Amber Finance Inc.,SMB,Financial Services,Austin,United States,North America,5,2023-01-01,9999-12-31,1
+116,C00105,Timber Transport Pty Ltd,SMB,Logistics,Melbourne,Australia,APAC,21,2023-01-01,9999-12-31,1
+117,C00106,Meridian Freight K.K.,Mid-Market,Logistics,Tokyo,Japan,APAC,22,2025-03-15,9999-12-31,1
+118,C00107,Pinnacle Learning Inc.,SMB,Education,Atlanta,United States,North America,6,2023-05-22,9999-12-31,1
+119,C00108,Meridian Hotels Inc.,SMB,Hospitality,Toronto,Canada,North America,7,2023-01-01,9999-12-31,1
+120,C00109,Beacon Labs SpA,Mid-Market,Technology,Santiago,Chile,LATAM,25,2026-01-04,9999-12-31,1
+121,C00110,Lakeside Hospitality GmbH,SMB,Hospitality,Berlin,Germany,EMEA,12,2023-01-01,9999-12-31,1
+122,C00111,Northgate Freight GmbH,Mid-Market,Logistics,Munich,Germany,EMEA,12,2026-04-20,2026-08-23,0
+123,C00111,Northgate Freight GmbH,Enterprise,Logistics,Munich,Germany,EMEA,12,2026-08-24,9999-12-31,1
+124,C00112,Lantern Clinics Inc.,SMB,Healthcare,Chicago,United States,North America,7,2023-01-01,9999-12-31,1
+125,C00113,Juniper Retail B.V.,Mid-Market,Retail,Amsterdam,Netherlands,EMEA,16,2023-08-24,9999-12-31,1
+126,C00114,Ember Digital SpA,Mid-Market,Technology,Santiago,Chile,LATAM,28,2023-01-01,9999-12-31,1
+127,C00115,Vantage Manufacturing Inc.,SMB,Manufacturing,Vancouver,Canada,North America,3,2023-01-01,9999-12-31,1
+128,C00116,Silverline Retail Pvt Ltd,Mid-Market,Retail,Mumbai,India,APAC,18,2023-01-01,9999-12-31,1
+129,C00117,Tidewater Hotels SAS,Mid-Market,Hospitality,Lyon,France,EMEA,15,2023-01-01,9999-12-31,1
+130,C00118,Keystone Health Pvt Ltd,SMB,Healthcare,Mumbai,India,APAC,20,2023-01-01,9999-12-31,1
+131,C00119,Ember Hospitality GmbH,SMB,Hospitality,Munich,Germany,EMEA,12,2026-08-14,9999-12-31,1
+132,C00120,Lantern Manufacturing Inc.,SMB,Manufacturing,Vancouver,Canada,North America,6,2023-01-01,9999-12-31,1
+133,C00121,Ridgeline Council B.V.,Enterprise,Public Sector,Amsterdam,Netherlands,EMEA,13,2023-01-01,9999-12-31,1
+134,C00122,Summit Authority Inc.,SMB,Public Sector,Toronto,Canada,North America,3,2025-10-11,9999-12-31,1
+135,C00123,Silverline Council SAS,SMB,Public Sector,Paris,France,EMEA,16,2023-07-29,9999-12-31,1
+136,C00124,Brightwater Freight S.A. de C.V.,Mid-Market,Logistics,Monterrey,Mexico,LATAM,26,2023-08-29,9999-12-31,1
+137,C00125,Falcon Health K.K.,SMB,Healthcare,Tokyo,Japan,APAC,20,2026-03-13,9999-12-31,1
+138,C00126,Riverbend Advisors S.A. de C.V.,SMB,Financial Services,Monterrey,Mexico,LATAM,28,2023-10-05,9999-12-31,1
+139,C00127,Crescent Schools Pty Ltd,SMB,Education,Sydney,Australia,APAC,21,2023-01-01,9999-12-31,1
+140,C00128,Blue Harbor Authority Inc.,Mid-Market,Public Sector,Vancouver,Canada,North America,8,2023-07-10,9999-12-31,1
+141,C00129,Brightwater Fabrication Inc.,SMB,Manufacturing,Vancouver,Canada,North America,5,2026-07-24,9999-12-31,1
+142,C00130,Highland Public Works B.V.,SMB,Public Sector,Amsterdam,Netherlands,EMEA,12,2024-11-22,9999-12-31,1
+143,C00131,Westbrook Stores Inc.,SMB,Retail,Chicago,United States,North America,4,2023-01-01,2025-09-22,0
+144,C00131,Westbrook Stores Inc.,Mid-Market,Retail,Chicago,United States,North America,4,2025-09-23,9999-12-31,1
+145,C00132,Willow Clinics Inc.,Mid-Market,Healthcare,Seattle,United States,North America,8,2023-01-01,9999-12-31,1
+146,C00133,Cedar Retail Inc.,SMB,Retail,Atlanta,United States,North America,4,2023-01-01,9999-12-31,1
+147,C00134,Copper Hospitality Inc.,SMB,Hospitality,Toronto,Canada,North America,8,2023-01-01,2025-05-21,0
+148,C00134,Copper Hospitality Inc.,Mid-Market,Hospitality,Toronto,Canada,North America,8,2025-05-22,9999-12-31,1
+149,C00135,Willow Medical Ltda,SMB,Healthcare,Rio de Janeiro,Brazil,LATAM,25,2023-01-01,9999-12-31,1
+150,C00136,Pinnacle Hotels Inc.,SMB,Hospitality,Austin,United States,North America,3,2023-01-01,9999-12-31,1
+151,C00137,Highland Schools S.A. de C.V.,SMB,Education,Mexico City,Mexico,LATAM,27,2023-01-01,9999-12-31,1
+152,C00138,Timber Digital Pte Ltd,SMB,Technology,Singapore,Singapore,APAC,18,2023-01-01,9999-12-31,1
+153,C00139,Ridgeline Schools Inc.,SMB,Education,Toronto,Canada,North America,3,2025-12-17,9999-12-31,1
+154,C00140,Ember Labs Inc.,Mid-Market,Technology,Vancouver,Canada,North America,3,2023-05-30,2023-10-11,0
+155,C00140,Ember Labs Inc.,Enterprise,Technology,Vancouver,Canada,North America,3,2023-10-12,9999-12-31,1
+156,C00141,Oakridge Labs S.A. de C.V.,Mid-Market,Technology,Monterrey,Mexico,LATAM,26,2023-06-18,9999-12-31,1
+157,C00142,Keystone Labs GmbH,Mid-Market,Technology,Berlin,Germany,EMEA,11,2026-08-23,9999-12-31,1
+158,C00143,Brightwater Learning Ltda,Mid-Market,Education,Sao Paulo,Brazil,LATAM,25,2023-01-01,9999-12-31,1
+159,C00144,Amber Health Pvt Ltd,SMB,Healthcare,Pune,India,APAC,22,2023-01-01,9999-12-31,1
+160,C00145,Atlas Stores Inc.,SMB,Retail,Seattle,United States,North America,5,2024-07-11,9999-12-31,1
+161,C00146,Ridgeline Fabrication Inc.,SMB,Manufacturing,Vancouver,Canada,North America,3,2023-01-01,9999-12-31,1
+162,C00147,Granite Manufacturing Inc.,Mid-Market,Manufacturing,Chicago,United States,North America,4,2023-01-01,9999-12-31,1
+163,C00148,Granite Freight Inc.,SMB,Logistics,Toronto,Canada,North America,3,2024-10-17,2025-04-07,0
+164,C00148,Granite Freight Inc.,Mid-Market,Logistics,Toronto,Canada,North America,3,2025-04-08,9999-12-31,1
+165,C00149,Quarry Stores Inc.,SMB,Retail,Atlanta,United States,North America,7,2024-09-28,9999-12-31,1
+166,C00150,Maple Authority Inc.,SMB,Public Sector,Toronto,Canada,North America,7,2024-02-05,9999-12-31,1
+167,C00151,Silverline Learning Inc.,SMB,Education,Toronto,Canada,North America,3,2023-01-20,9999-12-31,1
+168,C00152,Sable Academy Pte Ltd,SMB,Education,Singapore,Singapore,APAC,19,2023-01-01,2024-08-16,0
+169,C00152,Sable Academy Pte Ltd,Mid-Market,Education,Singapore,Singapore,APAC,19,2024-08-17,9999-12-31,1
+170,C00153,Quarry Transport SpA,SMB,Logistics,Santiago,Chile,LATAM,26,2023-01-01,9999-12-31,1
+171,C00154,Granite Clinics Ltd,SMB,Healthcare,Manchester,United Kingdom,EMEA,14,2023-01-01,9999-12-31,1
+172,C00155,Evergreen Retail Inc.,Mid-Market,Retail,Toronto,Canada,North America,3,2026-04-12,9999-12-31,1
+173,C00156,Juniper Public Works SAS,SMB,Public Sector,Paris,France,EMEA,12,2023-01-01,9999-12-31,1
+174,C00157,Crescent Logistics Pvt Ltd,SMB,Logistics,Pune,India,APAC,18,2024-12-29,9999-12-31,1
+175,C00158,Stonebridge Authority Ltda,Mid-Market,Public Sector,Rio de Janeiro,Brazil,LATAM,26,2023-07-13,2025-02-06,0
+176,C00158,Stonebridge Authority Ltda,Enterprise,Public Sector,Rio de Janeiro,Brazil,LATAM,26,2025-02-07,9999-12-31,1
+177,C00159,Tidewater Outfitters Inc.,SMB,Retail,Vancouver,Canada,North America,3,2023-01-01,9999-12-31,1
+178,C00160,Cobalt Logistics GmbH,SMB,Logistics,Berlin,Germany,EMEA,15,2023-04-14,9999-12-31,1
+179,C00161,Lantern Health B.V.,Enterprise,Healthcare,Amsterdam,Netherlands,EMEA,12,2024-07-17,9999-12-31,1
+180,C00162,Oakridge Authority GmbH,Mid-Market,Public Sector,Munich,Germany,EMEA,14,2023-01-01,9999-12-31,1
+181,C00163,Atlas Labs SpA,Mid-Market,Technology,Santiago,Chile,LATAM,28,2025-01-05,9999-12-31,1
+182,C00164,Keystone Fabrication Inc.,Enterprise,Manufacturing,Toronto,Canada,North America,5,2023-01-01,9999-12-31,1
+183,C00165,Driftwood Academy SpA,SMB,Education,Santiago,Chile,LATAM,25,2023-01-01,9999-12-31,1
+184,C00166,Ember Health B.V.,SMB,Healthcare,Amsterdam,Netherlands,EMEA,11,2025-01-04,9999-12-31,1
+185,C00167,Silverline Public Works GmbH,SMB,Public Sector,Berlin,Germany,EMEA,12,2023-01-01,2023-08-30,0
+186,C00167,Silverline Public Works GmbH,Mid-Market,Public Sector,Berlin,Germany,EMEA,12,2023-08-31,9999-12-31,1
+187,C00168,Ember Freight Inc.,SMB,Logistics,Austin,United States,North America,8,2023-01-01,9999-12-31,1
+188,C00169,Northgate Transport Pte Ltd,SMB,Logistics,Singapore,Singapore,APAC,19,2023-01-01,9999-12-31,1
+189,C00170,Stonebridge Medical B.V.,SMB,Healthcare,Amsterdam,Netherlands,EMEA,12,2026-06-10,9999-12-31,1
+190,C00171,Amber Medical Inc.,Enterprise,Healthcare,Toronto,Canada,North America,7,2025-03-12,9999-12-31,1
+191,C00172,Crescent Public Works GmbH,Mid-Market,Public Sector,Berlin,Germany,EMEA,13,2024-05-02,9999-12-31,1
+192,C00173,Harbor Manufacturing Inc.,SMB,Manufacturing,Vancouver,Canada,North America,3,2023-01-01,2024-07-21,0
+193,C00173,Harbor Manufacturing Inc.,Mid-Market,Manufacturing,Vancouver,Canada,North America,3,2024-07-22,9999-12-31,1
+194,C00174,Meridian Public Works Pty Ltd,SMB,Public Sector,Melbourne,Australia,APAC,21,2023-01-01,9999-12-31,1
+195,C00175,Blue Harbor Council Pty Ltd,Enterprise,Public Sector,Sydney,Australia,APAC,18,2023-01-01,9999-12-31,1
+196,C00176,Stonebridge Retail Inc.,SMB,Retail,Toronto,Canada,North America,6,2023-01-01,9999-12-31,1
+197,C00177,Cedar Industries B.V.,SMB,Manufacturing,Amsterdam,Netherlands,EMEA,16,2023-01-01,9999-12-31,1
+198,C00178,Cedar Academy SAS,Mid-Market,Education,Lyon,France,EMEA,14,2023-01-01,9999-12-31,1
+199,C00179,Falcon Academy SAS,Mid-Market,Education,Lyon,France,EMEA,11,2023-06-17,9999-12-31,1
+200,C00180,Meridian Systems SAS,SMB,Technology,Paris,France,EMEA,12,2023-01-01,9999-12-31,1
+201,C00181,Crescent Fabrication GmbH,SMB,Manufacturing,Munich,Germany,EMEA,15,2023-06-25,9999-12-31,1
+202,C00182,Oakridge Digital Inc.,SMB,Technology,Atlanta,United States,North America,4,2025-08-30,2026-01-13,0
+203,C00182,Oakridge Digital Inc.,Mid-Market,Technology,Atlanta,United States,North America,4,2026-01-14,9999-12-31,1
+204,C00183,Ember Council GmbH,Enterprise,Public Sector,Berlin,Germany,EMEA,14,2024-01-30,9999-12-31,1
+205,C00184,Keystone Advisors Pty Ltd,Mid-Market,Financial Services,Sydney,Australia,APAC,22,2023-05-18,9999-12-31,1
+206,C00185,Oakridge Systems Inc.,SMB,Technology,Toronto,Canada,North America,7,2023-01-01,9999-12-31,1
+207,C00186,Silverline Finance Inc.,SMB,Financial Services,Chicago,United States,North America,6,2024-06-24,9999-12-31,1
+208,C00187,Beacon Hospitality Inc.,SMB,Hospitality,Toronto,Canada,North America,3,2024-11-09,9999-12-31,1
+209,C00188,Juniper Finance Ltda,Mid-Market,Financial Services,Rio de Janeiro,Brazil,LATAM,26,2023-07-21,9999-12-31,1
+210,C00189,Timber Resorts SAS,SMB,Hospitality,Lyon,France,EMEA,14,2023-01-01,9999-12-31,1
+211,C00190,Blue Harbor Clinics Pvt Ltd,SMB,Healthcare,Mumbai,India,APAC,22,2025-04-06,2025-11-09,0
+212,C00190,Blue Harbor Clinics Pvt Ltd,Mid-Market,Healthcare,Mumbai,India,APAC,22,2025-11-10,9999-12-31,1
+213,C00191,Beacon Learning Pty Ltd,Mid-Market,Education,Sydney,Australia,APAC,19,2023-01-01,9999-12-31,1
+214,C00192,Maple Learning Ltd,SMB,Education,London,United Kingdom,EMEA,14,2023-12-30,9999-12-31,1
+215,C00193,Atlas Finance Inc.,SMB,Financial Services,Toronto,Canada,North America,4,2023-01-01,9999-12-31,1
+216,C00194,Atlas Digital SAS,Mid-Market,Technology,Lyon,France,EMEA,16,2023-01-01,9999-12-31,1
+217,C00195,Meridian Hospitality Inc.,SMB,Hospitality,Vancouver,Canada,North America,5,2023-01-01,9999-12-31,1
+218,C00196,Maple Digital Ltd,Mid-Market,Technology,London,United Kingdom,EMEA,16,2026-06-01,9999-12-31,1
+219,C00197,Harbor Advisors SpA,SMB,Financial Services,Santiago,Chile,LATAM,26,2026-08-27,9999-12-31,1
+220,C00198,Atlas Medical Inc.,SMB,Healthcare,Vancouver,Canada,North America,6,2023-01-01,9999-12-31,1
+221,C00199,Silverline Schools GmbH,SMB,Education,Munich,Germany,EMEA,12,2025-01-04,9999-12-31,1
+222,C00200,Harbor Medical Inc.,SMB,Healthcare,Atlanta,United States,North America,5,2024-01-10,9999-12-31,1
+223,C00201,Tidewater Freight Inc.,SMB,Logistics,Vancouver,Canada,North America,3,2023-01-01,9999-12-31,1
+224,C00202,Riverbend Academy Ltda,Enterprise,Education,Rio de Janeiro,Brazil,LATAM,28,2025-02-20,9999-12-31,1
+225,C00203,Oakridge Transport Pty Ltd,Mid-Market,Logistics,Sydney,Australia,APAC,23,2025-07-26,2026-05-11,0
+226,C00203,Oakridge Transport Pty Ltd,Enterprise,Logistics,Sydney,Australia,APAC,23,2026-05-12,9999-12-31,1
+227,C00204,Amber Industries GmbH,SMB,Manufacturing,Munich,Germany,EMEA,12,2023-01-01,9999-12-31,1
+228,C00205,Westbrook Hospitality Pvt Ltd,Enterprise,Hospitality,Pune,India,APAC,21,2023-01-01,9999-12-31,1
+229,C00206,Sable Logistics SAS,SMB,Logistics,Paris,France,EMEA,12,2023-01-01,9999-12-31,1
+230,C00207,Blue Harbor Health Inc.,SMB,Healthcare,Vancouver,Canada,North America,8,2023-01-01,9999-12-31,1
+231,C00208,Lantern Council GmbH,Enterprise,Public Sector,Munich,Germany,EMEA,14,2023-01-01,9999-12-31,1
+232,C00209,Tidewater Fabrication Inc.,SMB,Manufacturing,Austin,United States,North America,8,2023-01-01,9999-12-31,1
+233,C00210,Willow Retail Ltd,Mid-Market,Retail,London,United Kingdom,EMEA,14,2023-01-01,9999-12-31,1
+234,C00211,Juniper Industries GmbH,SMB,Manufacturing,Berlin,Germany,EMEA,15,2026-09-18,9999-12-31,1
+235,C00212,Ironwood Retail Pvt Ltd,SMB,Retail,Mumbai,India,APAC,19,2025-10-16,9999-12-31,1
+236,C00213,Driftwood Capital S.A. de C.V.,Mid-Market,Financial Services,Monterrey,Mexico,LATAM,28,2023-01-01,2023-10-29,0
+237,C00213,Driftwood Capital S.A. de C.V.,Enterprise,Financial Services,Monterrey,Mexico,LATAM,28,2023-10-30,9999-12-31,1
+238,C00214,Brightwater Medical SpA,SMB,Healthcare,Santiago,Chile,LATAM,27,2023-01-01,9999-12-31,1
+239,C00215,Cedar Manufacturing S.A. de C.V.,SMB,Manufacturing,Monterrey,Mexico,LATAM,27,2024-08-18,2025-01-30,0
+240,C00215,Cedar Manufacturing S.A. de C.V.,Mid-Market,Manufacturing,Monterrey,Mexico,LATAM,27,2025-01-31,9999-12-31,1
+241,C00216,Lantern Freight Inc.,Mid-Market,Logistics,Austin,United States,North America,3,2024-07-03,9999-12-31,1
+242,C00217,Meridian Advisors Inc.,Mid-Market,Financial Services,Vancouver,Canada,North America,4,2025-05-13,9999-12-31,1
+243,C00218,Tidewater Hospitality Inc.,SMB,Hospitality,Chicago,United States,North America,6,2025-06-16,9999-12-31,1
+244,C00219,Cobalt Public Works Pty Ltd,SMB,Public Sector,Melbourne,Australia,APAC,18,2023-01-01,9999-12-31,1
+245,C00220,Sable Digital Pty Ltd,SMB,Technology,Melbourne,Australia,APAC,19,2023-07-15,9999-12-31,1
+246,C00221,Willow Manufacturing GmbH,SMB,Manufacturing,Berlin,Germany,EMEA,14,2023-01-01,2026-01-30,0
+247,C00221,Willow Manufacturing GmbH,Mid-Market,Manufacturing,Berlin,Germany,EMEA,14,2026-01-31,9999-12-31,1
+248,C00222,Riverbend Manufacturing Inc.,Enterprise,Manufacturing,Vancouver,Canada,North America,4,2025-02-14,9999-12-31,1
+249,C00223,Pinnacle Public Works B.V.,Enterprise,Public Sector,Amsterdam,Netherlands,EMEA,16,2023-01-01,9999-12-31,1
+250,C00224,Timber Outfitters Ltd,SMB,Retail,London,United Kingdom,EMEA,16,2025-11-07,9999-12-31,1
+251,C00225,Lakeside Authority Inc.,Mid-Market,Public Sector,Austin,United States,North America,8,2026-05-13,9999-12-31,1
+252,C00226,Ironwood Transport Inc.,SMB,Logistics,Chicago,United States,North America,3,2023-01-01,9999-12-31,1
+253,C00227,Vantage Capital K.K.,Mid-Market,Financial Services,Tokyo,Japan,APAC,21,2023-01-01,9999-12-31,1
+254,C00228,Beacon Resorts Inc.,SMB,Hospitality,Toronto,Canada,North America,6,2026-04-20,9999-12-31,1
+255,C00229,Birch Digital B.V.,SMB,Technology,Amsterdam,Netherlands,EMEA,15,2026-04-13,9999-12-31,1
+256,C00230,Meridian Outfitters Pty Ltd,SMB,Retail,Sydney,Australia,APAC,21,2024-10-21,9999-12-31,1
+257,C00231,Lakeside Hospitality Pty Ltd,SMB,Hospitality,Melbourne,Australia,APAC,21,2023-01-01,9999-12-31,1
+258,C00232,Falcon Schools SAS,SMB,Education,Paris,France,EMEA,12,2024-12-08,9999-12-31,1
+259,C00233,Lantern Outfitters SpA,SMB,Retail,Santiago,Chile,LATAM,28,2023-01-01,9999-12-31,1
+260,C00234,Cedar Systems B.V.,Mid-Market,Technology,Amsterdam,Netherlands,EMEA,12,2023-01-01,9999-12-31,1
+261,C00235,Birch Medical SpA,Mid-Market,Healthcare,Santiago,Chile,LATAM,25,2024-02-22,9999-12-31,1
+262,C00236,Riverbend Schools GmbH,Mid-Market,Education,Munich,Germany,EMEA,14,2023-01-01,9999-12-31,1
+263,C00237,Harbor Manufacturing S.A. de C.V.,SMB,Manufacturing,Mexico City,Mexico,LATAM,27,2025-06-26,9999-12-31,1
+264,C00238,Ember Authority GmbH,SMB,Public Sector,Munich,Germany,EMEA,16,2023-01-01,9999-12-31,1
+265,C00239,Tidewater Clinics SAS,Enterprise,Healthcare,Paris,France,EMEA,12,2023-01-01,9999-12-31,1
+266,C00240,Ridgeline Advisors SpA,SMB,Financial Services,Santiago,Chile,LATAM,27,2023-05-30,9999-12-31,1
+267,C00241,Silverline Labs GmbH,SMB,Technology,Munich,Germany,EMEA,12,2023-01-01,9999-12-31,1
+268,C00242,Lantern Stores Inc.,Mid-Market,Retail,Toronto,Canada,North America,7,2023-01-01,2025-02-15,0
+269,C00242,Lantern Stores Inc.,Enterprise,Retail,Toronto,Canada,North America,7,2025-02-16,9999-12-31,1
+270,C00243,Silverline Advisors Ltd,SMB,Financial Services,Manchester,United Kingdom,EMEA,13,2023-01-01,9999-12-31,1
+271,C00244,Riverbend Logistics SAS,SMB,Logistics,Paris,France,EMEA,15,2023-12-09,9999-12-31,1
+272,C00245,Falcon Outfitters Inc.,SMB,Retail,Atlanta,United States,North America,3,2025-06-10,9999-12-31,1
+273,C00246,Blue Harbor Retail SAS,SMB,Retail,Paris,France,EMEA,11,2023-01-01,9999-12-31,1
+274,C00247,Orchard Hospitality Inc.,Enterprise,Hospitality,Vancouver,Canada,North America,7,2023-01-01,9999-12-31,1
+275,C00248,Blue Harbor Industries Pvt Ltd,SMB,Manufacturing,Mumbai,India,APAC,20,2023-08-06,9999-12-31,1
+276,C00249,Redwood Manufacturing S.A. de C.V.,SMB,Manufacturing,Monterrey,Mexico,LATAM,28,2023-01-01,9999-12-31,1
+277,C00250,Amber Transport Inc.,SMB,Logistics,Seattle,United States,North America,3,2023-10-17,9999-12-31,1
+278,C00251,Lantern Academy Ltd,Mid-Market,Education,Manchester,United Kingdom,EMEA,15,2023-01-01,9999-12-31,1
+279,C00252,Ember Outfitters SAS,SMB,Retail,Paris,France,EMEA,15,2023-04-22,9999-12-31,1
+280,C00253,Evergreen Outfitters Inc.,SMB,Retail,Seattle,United States,North America,8,2024-11-08,2025-05-17,0
+281,C00253,Evergreen Outfitters Inc.,Mid-Market,Retail,Seattle,United States,North America,8,2025-05-18,9999-12-31,1
+282,C00254,Lakeside Authority S.A. de C.V.,SMB,Public Sector,Monterrey,Mexico,LATAM,27,2026-04-11,9999-12-31,1
+283,C00255,Willow Learning Inc.,SMB,Education,Toronto,Canada,North America,8,2023-01-01,9999-12-31,1
+284,C00256,Stonebridge Council SAS,SMB,Public Sector,Lyon,France,EMEA,13,2023-01-01,9999-12-31,1
+285,C00257,Atlas Outfitters SAS,Mid-Market,Retail,Paris,France,EMEA,15,2026-04-06,2026-08-19,0
+286,C00257,Atlas Outfitters SAS,Enterprise,Retail,Paris,France,EMEA,15,2026-08-20,9999-12-31,1
+287,C00258,Northgate Logistics B.V.,Mid-Market,Logistics,Amsterdam,Netherlands,EMEA,13,2026-04-22,9999-12-31,1
+288,C00259,Vantage Schools Inc.,Mid-Market,Education,Toronto,Canada,North America,6,2023-01-01,9999-12-31,1
+289,C00260,Beacon Logistics GmbH,Enterprise,Logistics,Munich,Germany,EMEA,12,2024-04-19,9999-12-31,1
+290,C00261,Quarry Council Inc.,SMB,Public Sector,Vancouver,Canada,North America,3,2023-01-01,9999-12-31,1
+291,C00262,Willow Hospitality Pte Ltd,SMB,Hospitality,Singapore,Singapore,APAC,18,2023-01-01,9999-12-31,1
+292,C00263,Lantern Freight SpA,SMB,Logistics,Santiago,Chile,LATAM,26,2026-05-22,9999-12-31,1
+293,C00264,Ember Health SAS,SMB,Healthcare,Paris,France,EMEA,11,2023-01-01,9999-12-31,1
+294,C00265,Redwood Council Inc.,Mid-Market,Public Sector,Atlanta,United States,North America,3,2026-08-18,9999-12-31,1
+295,C00266,Birch Health GmbH,SMB,Healthcare,Berlin,Germany,EMEA,14,2023-01-01,9999-12-31,1
+296,C00267,Pinnacle Schools Inc.,SMB,Education,Toronto,Canada,North America,9,2025-09-13,9999-12-31,1
+297,C00268,Lakeside Clinics GmbH,Mid-Market,Healthcare,Munich,Germany,EMEA,14,2023-05-21,2026-08-22,0
+298,C00268,Lakeside Clinics GmbH,Enterprise,Healthcare,Munich,Germany,EMEA,14,2026-08-23,9999-12-31,1
+299,C00269,Ember Stores K.K.,SMB,Retail,Tokyo,Japan,APAC,22,2026-05-13,9999-12-31,1
+300,C00270,Sable Hospitality GmbH,Mid-Market,Hospitality,Berlin,Germany,EMEA,14,2023-01-01,9999-12-31,1
+301,C00271,Orchard Retail K.K.,Mid-Market,Retail,Osaka,Japan,APAC,18,2023-01-01,9999-12-31,1
+302,C00272,Summit Fabrication GmbH,SMB,Manufacturing,Berlin,Germany,EMEA,16,2023-01-01,9999-12-31,1
+303,C00273,Summit Finance Inc.,SMB,Financial Services,Vancouver,Canada,North America,6,2025-03-24,9999-12-31,1
+304,C00274,Northgate Advisors Inc.,SMB,Financial Services,Vancouver,Canada,North America,3,2023-01-01,9999-12-31,1
+305,C00275,Riverbend Learning Pty Ltd,SMB,Education,Sydney,Australia,APAC,23,2026-02-01,9999-12-31,1
+306,C00276,Redwood Medical Ltda,Enterprise,Healthcare,Sao Paulo,Brazil,LATAM,27,2023-01-01,9999-12-31,1
+307,C00277,Ironwood Digital Inc.,SMB,Technology,Vancouver,Canada,North America,4,2023-04-28,9999-12-31,1
+308,C00278,Timber Fabrication Inc.,SMB,Manufacturing,Toronto,Canada,North America,4,2023-01-01,9999-12-31,1
+309,C00279,Northgate Finance GmbH,Enterprise,Financial Services,Berlin,Germany,EMEA,15,2025-04-10,9999-12-31,1
+310,C00280,Stonebridge Advisors Pvt Ltd,Mid-Market,Financial Services,Mumbai,India,APAC,20,2023-01-01,9999-12-31,1
+311,C00281,Ember Finance B.V.,Mid-Market,Financial Services,Amsterdam,Netherlands,EMEA,15,2023-01-01,9999-12-31,1
+312,C00282,Meridian Authority Pte Ltd,SMB,Public Sector,Singapore,Singapore,APAC,20,2023-01-01,9999-12-31,1
+313,C00283,Harbor Retail Ltd,SMB,Retail,Manchester,United Kingdom,EMEA,12,2023-01-01,9999-12-31,1
+314,C00284,Granite Finance Inc.,Enterprise,Financial Services,Toronto,Canada,North America,5,2023-01-01,9999-12-31,1
+315,C00285,Falcon Transport S.A. de C.V.,SMB,Logistics,Monterrey,Mexico,LATAM,26,2023-01-01,9999-12-31,1
+316,C00286,Evergreen Academy Pte Ltd,Mid-Market,Education,Singapore,Singapore,APAC,18,2024-12-30,2026-09-14,0
+317,C00286,Evergreen Academy Pte Ltd,Enterprise,Education,Singapore,Singapore,APAC,18,2026-09-15,9999-12-31,1
+318,C00287,Vantage Freight Ltd,SMB,Logistics,Manchester,United Kingdom,EMEA,15,2023-01-01,9999-12-31,1
+319,C00288,Fernhill Resorts SpA,SMB,Hospitality,Santiago,Chile,LATAM,28,2023-01-01,9999-12-31,1
+320,C00289,Cobalt Authority B.V.,Enterprise,Public Sector,Amsterdam,Netherlands,EMEA,11,2023-01-01,9999-12-31,1
+321,C00290,Vantage Freight Inc.,SMB,Logistics,Seattle,United States,North America,5,2023-01-01,9999-12-31,1
+322,C00291,Maple Learning Inc.,Mid-Market,Education,Vancouver,Canada,North America,7,2024-07-26,9999-12-31,1
+323,C00292,Stonebridge Learning Inc.,Mid-Market,Education,Seattle,United States,North America,8,2024-02-06,9999-12-31,1
+324,C00293,Silverline Digital Inc.,SMB,Technology,Toronto,Canada,North America,5,2023-01-01,9999-12-31,1
+325,C00294,Harbor Learning GmbH,Mid-Market,Education,Berlin,Germany,EMEA,13,2023-07-17,9999-12-31,1
+326,C00295,Oakridge Manufacturing SAS,Mid-Market,Manufacturing,Lyon,France,EMEA,15,2023-01-01,9999-12-31,1
+327,C00296,Keystone Transport GmbH,SMB,Logistics,Munich,Germany,EMEA,14,2023-01-01,9999-12-31,1
+328,C00297,Oakridge Transport Inc.,Enterprise,Logistics,Austin,United States,North America,3,2025-04-08,9999-12-31,1
+329,C00298,Highland Advisors Inc.,SMB,Financial Services,Vancouver,Canada,North America,5,2024-07-09,9999-12-31,1
+330,C00299,Copper Fabrication GmbH,SMB,Manufacturing,Berlin,Germany,EMEA,16,2023-01-01,2024-04-05,0
+331,C00299,Copper Fabrication GmbH,Mid-Market,Manufacturing,Berlin,Germany,EMEA,16,2024-04-06,9999-12-31,1
+332,C00300,Stonebridge Council Ltd,Mid-Market,Public Sector,London,United Kingdom,EMEA,11,2023-01-01,9999-12-31,1
+333,C00301,Granite Schools Inc.,SMB,Education,Vancouver,Canada,North America,4,2023-01-01,9999-12-31,1
+334,C00302,Quarry Authority Inc.,SMB,Public Sector,Vancouver,Canada,North America,8,2026-01-28,9999-12-31,1
+335,C00303,Redwood Transport B.V.,Mid-Market,Logistics,Amsterdam,Netherlands,EMEA,13,2023-01-01,9999-12-31,1
+336,C00304,Ironwood Freight Inc.,SMB,Logistics,Austin,United States,North America,6,2023-01-01,9999-12-31,1
+337,C00305,Amber Schools Inc.,SMB,Education,Vancouver,Canada,North America,7,2023-01-01,9999-12-31,1
+338,C00306,Harbor Academy K.K.,SMB,Education,Osaka,Japan,APAC,22,2023-01-01,9999-12-31,1
+339,C00307,Blue Harbor Academy Inc.,SMB,Education,Vancouver,Canada,North America,6,2023-01-01,9999-12-31,1
+340,C00308,Crescent Manufacturing GmbH,Mid-Market,Manufacturing,Munich,Germany,EMEA,11,2023-02-15,9999-12-31,1
+341,C00309,Crescent Retail Ltd,SMB,Retail,London,United Kingdom,EMEA,13,2023-01-01,9999-12-31,1
+342,C00310,Crescent Retail Inc.,SMB,Retail,Seattle,United States,North America,7,2023-01-01,9999-12-31,1
+343,C00311,Granite Stores K.K.,Mid-Market,Retail,Tokyo,Japan,APAC,18,2025-06-26,9999-12-31,1
+344,C00312,Juniper Hospitality Inc.,SMB,Hospitality,Atlanta,United States,North America,8,2023-01-01,9999-12-31,1
+345,C00313,Falcon Logistics Inc.,Mid-Market,Logistics,Toronto,Canada,North America,3,2023-01-01,9999-12-31,1
+346,C00314,Redwood Fabrication Inc.,Mid-Market,Manufacturing,Chicago,United States,North America,4,2025-01-30,2026-04-10,0
+347,C00314,Redwood Fabrication Inc.,Enterprise,Manufacturing,Chicago,United States,North America,4,2026-04-11,9999-12-31,1
+348,C00315,Willow Logistics Inc.,Mid-Market,Logistics,Chicago,United States,North America,4,2023-08-08,9999-12-31,1
+349,C00316,Atlas Schools SAS,SMB,Education,Lyon,France,EMEA,13,2023-01-01,9999-12-31,1
+350,C00317,Summit Academy SAS,Mid-Market,Education,Lyon,France,EMEA,14,2023-01-01,9999-12-31,1
+351,C00318,Sable Retail SpA,SMB,Retail,Santiago,Chile,LATAM,27,2023-01-01,9999-12-31,1
+352,C00319,Vantage Logistics GmbH,Mid-Market,Logistics,Berlin,Germany,EMEA,14,2023-01-01,9999-12-31,1
+353,C00320,Keystone Logistics Pty Ltd,SMB,Logistics,Melbourne,Australia,APAC,18,2023-01-01,9999-12-31,1
+354,C00321,Evergreen Council Pty Ltd,SMB,Public Sector,Sydney,Australia,APAC,21,2023-01-01,9999-12-31,1
+355,C00322,Fernhill Transport Pte Ltd,SMB,Logistics,Singapore,Singapore,APAC,19,2023-01-27,9999-12-31,1
+356,C00323,Stonebridge Transport K.K.,Enterprise,Logistics,Tokyo,Japan,APAC,23,2025-05-01,9999-12-31,1
+357,C00324,Blue Harbor Capital Ltd,SMB,Financial Services,London,United Kingdom,EMEA,12,2023-07-18,9999-12-31,1
+358,C00325,Stonebridge Labs GmbH,SMB,Technology,Berlin,Germany,EMEA,16,2026-07-31,9999-12-31,1
+359,C00326,Northgate Digital Ltda,SMB,Technology,Sao Paulo,Brazil,LATAM,28,2023-01-01,9999-12-31,1
+360,C00327,Westbrook Hospitality SAS,SMB,Hospitality,Lyon,France,EMEA,15,2024-10-24,9999-12-31,1
+361,C00328,Pinnacle Public Works SAS,Enterprise,Public Sector,Lyon,France,EMEA,15,2023-01-01,9999-12-31,1
+362,C00329,Fernhill Capital Inc.,SMB,Financial Services,Toronto,Canada,North America,8,2023-02-14,9999-12-31,1
+363,C00330,Quarry Industries GmbH,Mid-Market,Manufacturing,Berlin,Germany,EMEA,15,2023-01-01,9999-12-31,1
+364,C00331,Keystone Stores Inc.,SMB,Retail,Toronto,Canada,North America,8,2023-01-01,9999-12-31,1
+365,C00332,Brightwater Hotels Inc.,SMB,Hospitality,Toronto,Canada,North America,6,2024-11-15,9999-12-31,1
+366,C00333,Birch Hospitality Pty Ltd,Mid-Market,Hospitality,Sydney,Australia,APAC,22,2023-01-01,9999-12-31,1
+367,C00334,Riverbend Council Inc.,Mid-Market,Public Sector,Atlanta,United States,North America,6,2023-01-01,9999-12-31,1
+368,C00335,Brightwater Finance Ltd,SMB,Financial Services,Manchester,United Kingdom,EMEA,12,2023-01-01,9999-12-31,1
+369,C00336,Vantage Digital Inc.,SMB,Technology,Toronto,Canada,North America,5,2023-01-01,9999-12-31,1
+370,C00337,Orchard Hospitality Ltda,SMB,Hospitality,Sao Paulo,Brazil,LATAM,25,2023-01-01,9999-12-31,1
+371,C00338,Evergreen Authority Inc.,Mid-Market,Public Sector,Toronto,Canada,North America,3,2023-01-01,2024-02-26,0
+372,C00338,Evergreen Authority Inc.,Enterprise,Public Sector,Toronto,Canada,North America,3,2024-02-27,9999-12-31,1
+373,C00339,Cobalt Freight Pte Ltd,Mid-Market,Logistics,Singapore,Singapore,APAC,22,2023-01-01,9999-12-31,1
+374,C00340,Meridian Fabrication K.K.,Mid-Market,Manufacturing,Tokyo,Japan,APAC,18,2025-12-14,9999-12-31,1
+375,C00341,Blue Harbor Industries Ltd,Mid-Market,Manufacturing,Manchester,United Kingdom,EMEA,16,2026-09-19,9999-12-31,1
+376,C00342,Riverbend Resorts Inc.,SMB,Hospitality,Toronto,Canada,North America,7,2023-01-01,9999-12-31,1
+377,C00343,Granite Fabrication B.V.,Mid-Market,Manufacturing,Amsterdam,Netherlands,EMEA,16,2023-01-01,9999-12-31,1
+378,C00344,Highland Systems Inc.,SMB,Technology,Toronto,Canada,North America,3,2025-03-03,9999-12-31,1
+379,C00345,Brightwater Medical Inc.,SMB,Healthcare,Vancouver,Canada,North America,7,2023-01-01,9999-12-31,1
+380,C00346,Timber Finance GmbH,Mid-Market,Financial Services,Munich,Germany,EMEA,16,2023-01-01,9999-12-31,1
+381,C00347,Copper Labs Pty Ltd,SMB,Technology,Melbourne,Australia,APAC,22,2023-10-25,9999-12-31,1
+382,C00348,Crescent Transport Ltd,SMB,Logistics,London,United Kingdom,EMEA,14,2023-01-01,9999-12-31,1
+383,C00349,Cedar Academy Pte Ltd,SMB,Education,Singapore,Singapore,APAC,22,2023-01-01,9999-12-31,1
+384,C00350,Lantern Manufacturing GmbH,SMB,Manufacturing,Berlin,Germany,EMEA,15,2025-09-03,9999-12-31,1
+385,C00351,Copper Council Inc.,SMB,Public Sector,Vancouver,Canada,North America,5,2023-01-01,9999-12-31,1
+386,C00352,Ember Stores GmbH,SMB,Retail,Berlin,Germany,EMEA,14,2025-09-30,9999-12-31,1
+387,C00353,Vantage Resorts K.K.,SMB,Hospitality,Osaka,Japan,APAC,23,2026-01-03,9999-12-31,1
+388,C00354,Silverline Labs Ltd,SMB,Technology,London,United Kingdom,EMEA,15,2023-03-22,9999-12-31,1
+389,C00355,Ironwood Finance Inc.,SMB,Financial Services,Vancouver,Canada,North America,3,2023-01-01,9999-12-31,1
+390,C00356,Cobalt Systems B.V.,Mid-Market,Technology,Amsterdam,Netherlands,EMEA,14,2026-01-24,2026-09-16,0
+391,C00356,Cobalt Systems B.V.,Enterprise,Technology,Amsterdam,Netherlands,EMEA,14,2026-09-17,9999-12-31,1
+392,C00357,Harbor Stores GmbH,Enterprise,Retail,Munich,Germany,EMEA,11,2023-12-02,9999-12-31,1
+393,C00358,Meridian Digital Pte Ltd,Mid-Market,Technology,Singapore,Singapore,APAC,19,2025-11-13,9999-12-31,1
+394,C00359,Crescent Health Pte Ltd,SMB,Healthcare,Singapore,Singapore,APAC,20,2023-04-16,9999-12-31,1
+395,C00360,Evergreen Health Inc.,SMB,Healthcare,Chicago,United States,North America,6,2024-06-02,2026-02-16,0
+396,C00360,Evergreen Health Inc.,Mid-Market,Healthcare,Chicago,United States,North America,6,2026-02-17,9999-12-31,1
+397,C00361,Timber Resorts Inc.,SMB,Hospitality,Vancouver,Canada,North America,5,2023-01-01,9999-12-31,1
+398,C00362,Birch Medical Pvt Ltd,SMB,Healthcare,Pune,India,APAC,18,2023-01-01,9999-12-31,1
+399,C00363,Oakridge Retail Inc.,SMB,Retail,Chicago,United States,North America,8,2023-01-01,9999-12-31,1
+400,C00364,Beacon Logistics Pty Ltd,SMB,Logistics,Melbourne,Australia,APAC,21,2024-10-23,9999-12-31,1
+401,C00365,Copper Council Pvt Ltd,SMB,Public Sector,Bengaluru,India,APAC,21,2024-07-16,9999-12-31,1
+402,C00366,Timber Authority Ltd,Mid-Market,Public Sector,London,United Kingdom,EMEA,13,2023-01-01,9999-12-31,1
+403,C00367,Westbrook Labs GmbH,Mid-Market,Technology,Munich,Germany,EMEA,15,2023-01-01,9999-12-31,1
+404,C00368,Westbrook Council Inc.,SMB,Public Sector,Chicago,United States,North America,6,2024-02-29,9999-12-31,1
+405,C00369,Ironwood Learning GmbH,Mid-Market,Education,Berlin,Germany,EMEA,15,2024-09-22,2025-12-26,0
+406,C00369,Ironwood Learning GmbH,Enterprise,Education,Berlin,Germany,EMEA,15,2025-12-27,9999-12-31,1
+407,C00370,Lakeside Learning Inc.,Enterprise,Education,Austin,United States,North America,9,2025-09-08,9999-12-31,1
+408,C00371,Lakeside Labs Inc.,SMB,Technology,Atlanta,United States,North America,3,2025-04-27,9999-12-31,1
+409,C00372,Summit Schools Pte Ltd,Enterprise,Education,Singapore,Singapore,APAC,20,2023-01-01,9999-12-31,1
+410,C00373,Westbrook Resorts Inc.,SMB,Hospitality,Seattle,United States,North America,4,2026-03-15,9999-12-31,1
+411,C00374,Oakridge Capital Pte Ltd,SMB,Financial Services,Singapore,Singapore,APAC,21,2023-01-01,9999-12-31,1
+412,C00375,Brightwater Freight GmbH,Mid-Market,Logistics,Berlin,Germany,EMEA,15,2023-01-01,9999-12-31,1
+413,C00376,Cedar Medical SAS,SMB,Healthcare,Lyon,France,EMEA,11,2023-09-29,9999-12-31,1
+414,C00377,Timber Manufacturing Ltd,SMB,Manufacturing,Manchester,United Kingdom,EMEA,11,2023-01-01,9999-12-31,1
+415,C00378,Evergreen Logistics Inc.,SMB,Logistics,Toronto,Canada,North America,6,2023-01-01,9999-12-31,1
+416,C00379,Falcon Digital Inc.,SMB,Technology,Chicago,United States,North America,4,2023-01-01,9999-12-31,1
+417,C00380,Vantage Finance GmbH,SMB,Financial Services,Berlin,Germany,EMEA,14,2023-01-01,2023-06-18,0
+418,C00380,Vantage Finance GmbH,Mid-Market,Financial Services,Berlin,Germany,EMEA,14,2023-06-19,9999-12-31,1
+419,C00381,Timber Medical Inc.,Mid-Market,Healthcare,Vancouver,Canada,North America,5,2025-07-02,9999-12-31,1
+420,C00382,Brightwater Medical Pvt Ltd,SMB,Healthcare,Bengaluru,India,APAC,21,2023-01-01,9999-12-31,1
+421,C00383,Ember Resorts Inc.,SMB,Hospitality,Vancouver,Canada,North America,5,2024-11-07,2026-07-05,0
+422,C00383,Ember Resorts Inc.,Mid-Market,Hospitality,Vancouver,Canada,North America,5,2026-07-06,9999-12-31,1
+423,C00384,Ironwood Clinics Inc.,SMB,Healthcare,Vancouver,Canada,North America,6,2023-09-18,9999-12-31,1
+424,C00385,Quarry Labs Inc.,Mid-Market,Technology,Seattle,United States,North America,7,2024-05-03,9999-12-31,1
+425,C00386,Summit Hospitality Inc.,SMB,Hospitality,Atlanta,United States,North America,8,2023-01-01,9999-12-31,1
+426,C00387,Keystone Authority K.K.,SMB,Public Sector,Tokyo,Japan,APAC,20,2023-01-01,2023-12-08,0
+427,C00387,Keystone Authority K.K.,Mid-Market,Public Sector,Tokyo,Japan,APAC,20,2023-12-09,9999-12-31,1
+428,C00388,Willow Authority K.K.,SMB,Public Sector,Osaka,Japan,APAC,19,2023-01-01,9999-12-31,1
+429,C00389,Pinnacle Medical Ltd,Mid-Market,Healthcare,London,United Kingdom,EMEA,14,2023-01-01,9999-12-31,1
+430,C00390,Brightwater Transport Inc.,SMB,Logistics,Vancouver,Canada,North America,6,2023-01-01,9999-12-31,1
+431,C00391,Lantern Systems Inc.,SMB,Technology,Chicago,United States,North America,8,2023-03-05,9999-12-31,1
+432,C00392,Silverline Hotels K.K.,Mid-Market,Hospitality,Osaka,Japan,APAC,22,2025-08-30,9999-12-31,1
+433,C00393,Copper Health Pty Ltd,SMB,Healthcare,Melbourne,Australia,APAC,21,2023-01-01,9999-12-31,1
+434,C00394,Vantage Hotels Inc.,Mid-Market,Hospitality,Vancouver,Canada,North America,6,2023-01-01,9999-12-31,1
+435,C00395,Riverbend Learning Ltd,Enterprise,Education,Manchester,United Kingdom,EMEA,13,2023-01-01,9999-12-31,1
+436,C00396,Tidewater Stores Inc.,SMB,Retail,Vancouver,Canada,North America,8,2023-06-13,9999-12-31,1
+437,C00397,Brightwater Digital Pte Ltd,SMB,Technology,Singapore,Singapore,APAC,18,2023-07-01,9999-12-31,1
+438,C00398,Amber Labs Ltd,SMB,Technology,Manchester,United Kingdom,EMEA,15,2023-01-01,9999-12-31,1
+439,C00399,Beacon Medical S.A. de C.V.,Enterprise,Healthcare,Monterrey,Mexico,LATAM,27,2024-09-14,9999-12-31,1
+440,C00400,Vantage Capital GmbH,Enterprise,Financial Services,Berlin,Germany,EMEA,15,2023-01-01,9999-12-31,1
+441,C00401,Highland Finance Pte Ltd,SMB,Financial Services,Singapore,Singapore,APAC,19,2023-01-01,9999-12-31,1
+442,C00402,Granite Finance SAS,Mid-Market,Financial Services,Paris,France,EMEA,11,2023-01-01,2024-02-21,0
+443,C00402,Granite Finance SAS,Enterprise,Financial Services,Paris,France,EMEA,11,2024-02-22,9999-12-31,1
+444,C00403,Meridian Hotels GmbH,SMB,Hospitality,Munich,Germany,EMEA,15,2026-07-29,9999-12-31,1
+445,C00404,Quarry Clinics Ltd,Mid-Market,Healthcare,London,United Kingdom,EMEA,15,2023-01-01,9999-12-31,1
+446,C00405,Orchard Systems SAS,SMB,Technology,Paris,France,EMEA,14,2023-01-01,9999-12-31,1
+447,C00406,Westbrook Labs Pvt Ltd,SMB,Technology,Pune,India,APAC,23,2025-06-03,9999-12-31,1
+448,C00407,Quarry Resorts Inc.,Mid-Market,Hospitality,Seattle,United States,North America,7,2026-04-20,9999-12-31,1
+449,C00408,Amber Stores Inc.,Mid-Market,Retail,Chicago,United States,North America,6,2023-01-01,9999-12-31,1
+450,C00409,Birch Outfitters Inc.,Mid-Market,Retail,Chicago,United States,North America,8,2024-03-20,9999-12-31,1
+451,C00410,Cobalt Medical Inc.,SMB,Healthcare,Atlanta,United States,North America,8,2023-01-01,9999-12-31,1
+452,C00411,Harbor Logistics S.A. de C.V.,Mid-Market,Logistics,Monterrey,Mexico,LATAM,28,2024-07-21,9999-12-31,1
+453,C00412,Blue Harbor Public Works Inc.,SMB,Public Sector,Toronto,Canada,North America,4,2024-02-15,2025-12-18,0
+454,C00412,Blue Harbor Public Works Inc.,Mid-Market,Public Sector,Toronto,Canada,North America,4,2025-12-19,9999-12-31,1
+455,C00413,Harbor Council Pty Ltd,Enterprise,Public Sector,Sydney,Australia,APAC,21,2023-01-01,9999-12-31,1
+456,C00414,Highland Hotels Ltd,SMB,Hospitality,London,United Kingdom,EMEA,15,2025-03-12,9999-12-31,1
+457,C00415,Fernhill Systems B.V.,Mid-Market,Technology,Amsterdam,Netherlands,EMEA,14,2023-01-01,9999-12-31,1
+458,C00416,Birch Resorts S.A. de C.V.,Enterprise,Hospitality,Monterrey,Mexico,LATAM,27,2026-08-18,9999-12-31,1
+459,C00417,Stonebridge Health SAS,Mid-Market,Healthcare,Paris,France,EMEA,16,2026-09-15,9999-12-31,1
+460,C00418,Evergreen Council K.K.,SMB,Public Sector,Tokyo,Japan,APAC,19,2023-01-01,2026-05-11,0
+461,C00418,Evergreen Council K.K.,Mid-Market,Public Sector,Tokyo,Japan,APAC,19,2026-05-12,9999-12-31,1
+462,C00419,Beacon Industries B.V.,SMB,Manufacturing,Amsterdam,Netherlands,EMEA,11,2023-01-01,9999-12-31,1
+463,C00420,Blue Harbor Academy B.V.,SMB,Education,Amsterdam,Netherlands,EMEA,14,2025-09-28,9999-12-31,1

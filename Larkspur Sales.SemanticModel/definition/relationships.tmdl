@@ -1,0 +1,29 @@
+relationship b45451c2-6b52-4f35-b37e-343619bd56ce
+	fromColumn: Sales.'Order Date'
+	toColumn: Date.Date
+
+relationship 79cf5b71-1c39-4bf2-8e4c-fbaa43ce15ca
+	isActive: false
+	fromColumn: Sales.'Ship Date'
+	toColumn: Date.Date
+
+relationship 5adeee7d-8933-45ca-a29b-056fd0443e1d
+	fromColumn: Sales.CustomerKey
+	toColumn: Customer.CustomerKey
+
+relationship 140fac7d-0e4e-472f-b414-3739624ab5d0
+	fromColumn: Sales.ProductKey
+	toColumn: Product.ProductKey
+
+relationship fa7a3e02-2b8b-4ede-afc5-6ac586d9641b
+	fromColumn: Sales.EmployeeKey
+	toColumn: 'Sales Team'.EmployeeKey
+
+relationship eb4c4463-ed75-4441-b59c-a8b4968b3b4a
+	fromColumn: Targets.'Month Start'
+	toColumn: Date.Date
+
+relationship e7cef5ad-4621-49c5-9509-00f9cc928ffb
+	fromColumn: Targets.EmployeeKey
+	toColumn: 'Sales Team'.EmployeeKey
+

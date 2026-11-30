@@ -1,0 +1,74 @@
+/// Monthly sales targets, one row per account executive per month. Coarser grain than Sales: it joins to Date on the first day of the month.
+table Targets
+
+	/// Sales target for the period. Targets exist per month, so the measure is blank when the date filter does not cover whole months (a single day, a week, or a weekday filter).
+	measure Target =
+			VAR DaysInFilter = COUNTROWS ( 'Date' )
+			VAR DaysInFilteredMonths =
+			    CALCULATE (
+			        COUNTROWS ( 'Date' ),
+			        REMOVEFILTERS ( 'Date' ),
+			        VALUES ( 'Date'[Month Start] )
+			    )
+			VAR CoversWholeMonths = DaysInFilter = DaysInFilteredMonths
+			RETURN
+			    IF ( CoversWholeMonths, SUM ( Targets[Target Amount] ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Targets
+
+	/// Net Sales as a share of Target.
+	measure 'Target Attainment %' = DIVIDE ( [Net Sales], [Target] )
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		displayFolder: Targets
+
+	/// Net Sales minus Target. Blank when there is no target for the period.
+	measure 'Target Variance' =
+			VAR PeriodTarget = [Target]
+			RETURN
+			    IF ( NOT ISBLANK ( PeriodTarget ), [Net Sales] - PeriodTarget )
+		formatString: +\$#,0;-\$#,0;\$#,0
+		displayFolder: Targets
+
+	column EmployeeKey
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: EmployeeKey
+
+	/// First day of the target month. Joins to Date[Date].
+	column 'Month Start'
+		dataType: dateTime
+		isHidden
+		isAvailableInMdx: false
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Target value for the month. Use the Target measure rather than this column.
+	column 'Target Amount'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		formatString: \$#,0;(\$#,0);\$#,0
+		summarizeBy: none
+		sourceColumn: TargetAmount
+
+	partition Targets = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("Targets.csv"),
+				    Typed = Table.TransformColumnTypes(
+				        Source,
+				        {{"EmployeeKey", Int64.Type}, {"MonthStart", type date}, {"TargetAmount", Currency.Type}},
+				        "en-US"
+				    )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

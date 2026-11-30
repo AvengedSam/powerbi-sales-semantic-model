@@ -1,0 +1,10 @@
+/// Each signed-in user sees their own sales and everyone below them in the sales hierarchy. The filter on Sales Team flows to Sales and Targets. A user who is not in Sales Team sees no sales at all.
+role 'Sales Hierarchy'
+	modelPermission: read
+
+	tablePermission 'Sales Team' =
+			VAR SignedInEmployeeKey =
+			    LOOKUPVALUE ( 'Sales Team'[EmployeeKey], 'Sales Team'[Email], USERPRINCIPALNAME () )
+			RETURN
+			    PATHCONTAINS ( 'Sales Team'[Path], SignedInEmployeeKey )
+
